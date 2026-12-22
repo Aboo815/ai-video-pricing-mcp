@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Aboo815/ai-video-pricing-mcp",
+  "title": "AI Video API Pricing",
+  "description": "Compare per-second AI video API prices (Seedance, Wan, MiniMax) and estimate batch costs.",
+  "repository": {
+    "url": "https://github.com/Aboo815/ai-video-pricing-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://pricing.pxrouter.com/?utm_source=mcp&utm_medium=tool&utm_campaign=pricing",
+  "version": "1.0.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "ai-video-pricing-mcp",
+      "version": "1.0.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "PRICING_URL",
+          "description": "Remote price table URL, or \"off\" to use only the bundled table.",
+          "isRequired": false,
+          "isSecret": false,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}
