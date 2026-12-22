@@ -7,8 +7,8 @@ import { Client } from "@modelcontextprotocol/sdk/client/index.js";
 import { StdioClientTransport } from "@modelcontextprotocol/sdk/client/stdio.js";
 
 const LINK = "https://pricing.pxrouter.com/?utm_source=mcp&utm_medium=tool&utm_campaign=pricing";
-const CHANNEL = "Direct official sub-account access (per-second billing, no waitlist, low-threshold paid testing)";
-const BANNED = /relay|proxy|free trial/i;
+const CHANNEL = "Enterprise Direct / Direct official channel (per-second billing, no waitlist, low-threshold paid testing)";
+const BANNED = /relay|proxy|free trial|sub-?account/i;
 const root = new URL("../", import.meta.url);
 
 async function withServer(url, fn) {
@@ -39,7 +39,7 @@ await withServer("off", async (call, client) => {
   const s26 = await call("list_video_api_pricing", { model: "Seedance 2.6", resolution: "720P" });
   assert.match(s26.text, /Seedance 2\.6 \| 720p \| \$0\.2530 \| \$0\.1770 \(save 30%\) \| \$0\.0589 \(save 77%\)/);
 
-  // 100 x 5 s = 500 s: official 126.50, sub-account 88.50, saving 38.00
+  // 100 x 5 s = 500 s: official 126.50, Enterprise Direct 88.50, saving 38.00
   const e = await call("estimate_video_cost", { count: 100, duration_seconds: 5, resolution: "720p" });
   assert.match(e.text, /\| Seedance 2\.6 \| \$126\.50 \| \$88\.50 \(save 30%\) \| \$38\.00 \| \$29\.45 /);
   assert.match(e.text, /MiniMax Hailuo H3 \[768p\] \| \$40\.00 \| \$32\.00/);
@@ -51,7 +51,7 @@ await withServer("off", async (call, client) => {
   }
   const long = await call("estimate_video_cost", { count: 1, duration_seconds: 40, resolution: "1080p" });
   assert.match(long.text, /not supported by: .*Seedance 2\.6/);
-  assert.match(long.text, /does not publish an official sub-account price/);
+  assert.match(long.text, /does not publish an Enterprise Direct price/);
   assert.ok((await call("list_video_api_pricing", { model: "nope" })).isError);
   assert.ok((await call("estimate_video_cost", { count: 1, duration_seconds: 5, resolution: "9p" })).isError);
 });
