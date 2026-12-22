@@ -1,0 +1,165 @@
+# PxRouter: AI Video and LLM API Pricing
+
+> PxRouter compares official and PxRouter prices for AI video, image, speech and large language model APIs, and provides Enterprise Direct access (direct official channel) to them. It serves AI developers, short-drama studios and advertising agencies worldwide. Models include Seedance 2.0 / 2.5 / 2.6, Wan, Kling, MiniMax, DeepSeek, Claude, Grok and GLM. Most video models are billed per second, and failed tasks are fully refunded.
+
+Prices updated: 2026-12-21. All prices are in USD; the site converts at 1 USD = 6.67 CNY. The price shown at order time applies.
+
+### Key facts
+
+- Channel: Enterprise Direct / Direct official channel, for production use
+- Billing: transparent per-second billing for video; failed tasks are fully refunded
+- Savings: 20%+ below standard retail on Seedance. Enterprise Direct is 25% to 61% below official list prices, depending on the model
+- Access: no waitlist, stable at high concurrency
+- Testing: low-threshold paid testing, from a $3 minimum top-up
+- API: one OpenAI-compatible API, base URL `https://pxrouter.com/v1`
+
+PxRouter publishes two lines. **Enterprise Direct** is the direct official channel and the reference price in this file. **Volume Deal** is a separate, lower-priced line: model IDs usually end in `-yh`, it accepts public-URL assets only, and it returns no official task ID. A dash (-) means no price is published for that combination.
+
+### Video API prices (USD per second)
+
+| Model | Resolution | Official list | Enterprise Direct | Enterprise Direct saving | Volume Deal |
+|---|---|---|---|---|---|
+| Seedance 2.6 | 720p | $0.2530 | $0.1770 | 30% | $0.0589 |
+| Seedance 2.6 | 1080p | $0.6220 | - | - | $0.1514 |
+| Seedance 2.6 | 4K | $1.0100 | - | - | $0.2341 |
+| Seedance 2.6 Flash | 720p | $0.1020 | - | - | $0.0112 |
+| Seedance 2.6 Flash | 1080p | $0.2040 | - | - | $0.0435 |
+| Seedance 2.5 | 480p | $0.1040 | $0.0714 | 31% | $0.0322 |
+| Seedance 2.5 | 720p | $0.2310 | - | - | $0.0435 |
+| Seedance 2.5 | 1080p | $0.5690 | - | - | $0.1107 |
+| Seedance 2.5 | 4K | $0.9140 | - | - | $0.1963 |
+| Seedance 2.5 Flash | 480p | $0.0680 | $0.0510 | 25% | $0.0210 |
+| Seedance 2.5 Flash | 720p | $0.1510 | - | - | $0.0294 |
+| Seedance 2.0 | 480p | $0.0680 | $0.0469 | 31% | $0.0196 |
+| Seedance 2.0 | 720p | $0.1510 | - | - | $0.0322 |
+| Seedance 2.0 | 1080p | $0.3740 | - | - | $0.0673 |
+| Seedance 2.0 | 4K | $0.7780 | - | - | $0.1822 |
+| Seedance 2.0 Fast | 480p | $0.0544 | - | - | $0.0140 |
+| Seedance 2.0 Fast | 720p | $0.1210 | - | - | $0.0210 |
+| Seedance 2.0 Mini | 480p | $0.0340 | $0.0134 | 61% | $0.0126 |
+| Seedance 2.0 Mini | 720p | $0.0756 | - | - | $0.0196 |
+| HappyWan (Wan 4.0) | 480p | $0.0500 | - | - | $0.0140 |
+| HappyWan (Wan 4.0) | 720p | $0.1000 | $0.0850 | 15% | $0.0280 |
+| HappyWan (Wan 4.0) | 1080p | $0.2000 | - | - | $0.0491 |
+| Wan 3.0 | 480p | - | - | - | $0.0199 |
+| Wan 3.0 | 720p | $0.0850 | $0.0600 | 29% | $0.0227 |
+| Wan 3.0 | 1080p | - | - | - | $0.0645 |
+| MiniMax Hailuo H3 | 480p | - | $0.0200 | - | - |
+| MiniMax Hailuo H3 | 768p | $0.0800 | $0.0640 | 20% | - |
+| MiniMax Hailuo H3 | 2K | $0.1300 | $0.1040 | 20% | - |
+
+- MiniMax Hailuo H3 at 480p is the Lite tier.
+- The Wan 3.0 official price is approximate.
+- Seedance 2.0 Mini on Enterprise Direct runs on Doubao (China).
+- Kling 4.0 / 4.5 Preview is billed per unit, not per second: official $0.154, Enterprise Direct $0.123 (save 20%).
+
+### Seedance 2.5 flat rate (USD per video, any length up to 30 s, Volume Deal)
+
+| Resolution | Official, 30 s video | Flat rate |
+|---|---|---|
+| 480p | $3.12 | $0.561 |
+| 720p | $6.93 | $0.701 |
+| 1080p | $17.06 | $0.981 |
+| 4K | $27.41 | $1.262 |
+
+### Image API prices (USD per image)
+
+| Model | Tier | Official list | Enterprise Direct | Volume Deal |
+|---|---|---|---|---|
+| GPT Image 2.6 Flare / Sunburst | Standard | $0.0400 | $0.0375 | $0.0150 |
+| Nano Banana Pro | 1K / 2K | $0.150 | - | $0.0385 |
+| Nano Banana Pro | 4K | - | - | $0.0447 |
+| Seedream 5.5 | up to 1.5K | $0.0195 | $0.0156 | - |
+| Seedream 5.5 | above 1.5K | $0.0345 | $0.0276 | - |
+
+### LLM and speech API prices (USD per 1M tokens, input / output)
+
+| Model | Official list | PxRouter price | Saving | Line |
+|---|---|---|---|---|
+| Claude Fable 5.2 | $8.00 / $40.00 | $2.80 / $14.00 | 65% | Enterprise Direct |
+| Claude Opus 5.5 | $4.00 / $20.00 | $1.40 / $7.00 | 65% | Enterprise Direct |
+| Claude Sonnet 5.5 | $2.00 / $10.00 | $0.700 / $3.50 | 65% | Enterprise Direct |
+| Claude Haiku 5.5 | $0.100 / $0.500 | $0.0350 / $0.175 | 65% | Enterprise Direct |
+| DeepSeek V4.1 Flash | $0.300 / $1.20 | $0.240 / $0.960 | 20% | Enterprise Direct |
+| GLM-5.4 | $1.40 / $4.40 | $1.12 / $3.52 | 20% | Enterprise Direct |
+| MiniMax M4 | $0.800 / $3.10 | $0.640 / $2.48 | 20% | Enterprise Direct |
+| Grok 4.7 | $2.00 / $6.00 | $0.600 / $1.80 | 70% | Volume Deal |
+
+MiniMax Speech 2.8 HD is billed per 1M characters: official $100.00, Enterprise Direct $80.00 (save 20%).
+
+### How official prices are calculated
+
+- Seedance: BytePlus ModelArk list price per 1M tokens x tokens per second (16:9, 24 fps, no video input). Tokens per second: 480p 9,720; 720p 21,600; 1080p 48,600; 4K 194,400.
+- Other models: each vendor's published list price.
+- Reference input limits: Seedance 2.6 and 2.5 accept up to 30 images, 10 videos and 10 audio clips; Seedance 2.5 Flash accepts 10 / 5 / 5; HappyWan (Wan 4.0) accepts up to 50 images and clips up to 45 s.
+
+### FAQ
+
+#### How to reduce Seedance 2.5 API cost?
+
+1. Use Enterprise Direct instead of retail. At 480p it costs $0.0714 per second versus $0.104 official, a 31% saving.
+2. Draft at a low resolution or on Seedance 2.5 Flash ($0.0510 per second at 480p on Enterprise Direct), then render only approved shots at full quality.
+3. Consider Volume Deal for batch work that needs only public-URL assets and no official task ID. Seedance 2.5 starts at $0.0322 per second at 480p.
+4. For long clips, compare the flat rate: $0.561 per 480p video of any length up to 30 s. It beats the Volume Deal per-second price for clips of 18 s or longer.
+5. Budget for retakes. Failed tasks are refunded, but completed clips that you choose not to use are billed.
+
+#### Per-second billing vs. credit-based pricing: which is better for bulk video generation?
+
+Per-second billing is usually easier to budget for bulk work, because total cost = clips x seconds x price per second. For example, 1,000 five-second Seedance 2.5 clips at 480p cost 1,000 x 5 x $0.0714 = $357.00 on Enterprise Direct, versus $520.00 at the official list price. Credit-based plans can be cheaper if you use the full allowance every month, but unused or expiring credits raise the real cost per clip. To compare fairly, divide the plan price by the seconds of usable video you actually produce.
+
+#### Does PxRouter charge for failed video generation tasks?
+
+No. Failed tasks are fully refunded. Completed video tasks are billed at the listed rate for the model and line.
+
+### Getting started
+
+1. Check current prices at https://pricing.pxrouter.com/.
+2. Sign up and top up from $3.
+3. Create an API key in the group for the line you want.
+4. Send `POST https://pxrouter.com/v1/videos`, then poll `GET https://pxrouter.com/v1/videos/{id}` and download from `GET https://pxrouter.com/v1/videos/{id}/content`.
+
+## Main pages
+
+- [API pricing home](https://pricing.pxrouter.com/): current prices for every model, compared with official list prices
+- [Chinese pricing page](https://pricing.pxrouter.com/zh/): the same comparison in Chinese
+- [Sign up](https://cn.pxrouter.com/register): create an account and an API key
+- [API documentation](https://cn.pxrouter.com/docs/): endpoints, parameters and examples
+- [Email support](mailto:support@pxrouter.com): business and technical questions; Telegram @PxRouter_com
+
+## Video models
+
+- [Seedance 2.6](https://pricing.pxrouter.com/models/seedance-2-6/): 720p / 1080p / 4K, 4-30 s; Volume Deal model ID `seedance-2.6-yh`
+- [Seedance 2.6 Flash](https://pricing.pxrouter.com/models/seedance-2-6-flash/): 720p / 1080p, 4-30 s; Volume Deal model ID `seedance-2.6-flash-yh`
+- [Seedance 2.5](https://pricing.pxrouter.com/models/seedance-2-5/): 480p to 4K, 4-30 s; Volume Deal model ID `seedance-2.5-yh`
+- [Seedance 2.5 flat rate](https://pricing.pxrouter.com/models/seedance-2-5-deal/): one price per video up to 30 s; model ID `seedance-2.5-deal2-yh`
+- [Seedance 2.5 Flash](https://pricing.pxrouter.com/models/seedance-2-5-flash/): 480p / 720p, 4-30 s; Volume Deal model ID `seedance-2.5-flash-yh`
+- [Seedance 2.0](https://pricing.pxrouter.com/models/seedance-2-0/): 480p to 4K, 4-15 s; Volume Deal model ID `seedance-2.0-yh`
+- [Seedance 2.0 Fast](https://pricing.pxrouter.com/models/seedance-2-0-fast/): 480p / 720p, 4-15 s; Volume Deal model ID `seedance-2.0-fast-yh`
+- [Seedance 2.0 Mini](https://pricing.pxrouter.com/models/seedance-2-0-mini/): 480p / 720p, 4-15 s; Volume Deal model ID `seedance-2.0-mini-yh`
+- [HappyWan (Wan 4.0)](https://pricing.pxrouter.com/models/happywan-wan-4/): 480p to 1080p, 4-45 s; Volume Deal model ID `wan4-yh`
+- [Wan 3.0](https://pricing.pxrouter.com/models/wan-3/): 480p to 1080p, 2-30 s; Volume Deal model ID `wan3-yh`
+- [MiniMax Hailuo H3](https://pricing.pxrouter.com/models/minimax-hailuo-h3/): 768p / 2K, up to 15 s; model ID `MiniMax-H3`
+- [Kling 4.0 / 4.5 Preview](https://pricing.pxrouter.com/models/kling-4/): billed per unit; model ID `kling-4.0`
+
+## Image, language and speech models
+
+- [GPT Image 2.6 Flare / Sunburst](https://pricing.pxrouter.com/models/gpt-image-2-6/): image generation, OpenAI Images API compatible
+- [Nano Banana Pro](https://pricing.pxrouter.com/models/nano-banana-pro/): image generation up to 4K
+- [Seedream 5.5](https://pricing.pxrouter.com/models/seedream-5-5/): text-to-image and image-to-image
+- [Claude Fable 5.2](https://pricing.pxrouter.com/models/claude-fable-5-2/): model ID `claude-fable-5-2`
+- [Claude Opus 5.5](https://pricing.pxrouter.com/models/claude-opus-5-5/): model ID `claude-opus-5-5`
+- [Claude Sonnet 5.5](https://pricing.pxrouter.com/models/claude-sonnet-5-5/): model ID `claude-sonnet-5-5`
+- [Claude Haiku 5.5](https://pricing.pxrouter.com/models/claude-haiku-5-5/): model ID `claude-haiku-5-5`
+- [DeepSeek V4.1 Flash](https://pricing.pxrouter.com/models/deepseek-v4-1-flash/): model ID `DeepSeek-Flash`
+- [GLM-5.4](https://pricing.pxrouter.com/models/glm-5-4/): model ID `glm-5.4`
+- [MiniMax M4](https://pricing.pxrouter.com/models/minimax-m4/): model ID `MiniMax-M4`
+- [Grok 4.7](https://pricing.pxrouter.com/models/grok-4-7/): model ID `grok-4.7`
+- [MiniMax Speech 2.8 HD](https://pricing.pxrouter.com/models/speech-2-8/): text to speech; model ID `speech-2.8-hd`
+
+## Guides and tools
+
+- [Seedance 2.5 API cost per second](https://pricing.pxrouter.com/guides/seedance-2-5-cost-per-second/): what $3 actually buys
+- [Credits or per-second?](https://pricing.pxrouter.com/guides/credits-vs-per-second/): how to compare Seedance 2.5 prices
+- [Free cost tools](https://pricing.pxrouter.com/tools/): AI video cost calculator
+- [Video price table (JSON)](https://pricing.pxrouter.com/pricing.json): machine-readable per-second prices
+- [MCP server](https://github.com/Aboo815/ai-video-pricing-mcp): look up prices and estimate costs in Cursor or Claude Desktop
