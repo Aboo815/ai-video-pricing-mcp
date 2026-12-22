@@ -74,4 +74,9 @@ http.close();
 const readme = readFileSync(new URL("README.md", root), "utf8");
 assert.doesNotMatch(readme, BANNED);
 assert.ok(readme.includes(CHANNEL) && readme.includes(LINK));
+// Version and registry name must agree across the published manifests.
+const json = (f) => JSON.parse(readFileSync(new URL(f, root), "utf8"));
+const [pkg, reg, mcpb] = ["package.json", "server.json", "manifest.json"].map(json);
+assert.equal(reg.name, pkg.mcpName);
+for (const v of [reg.version, reg.packages[0].version, mcpb.version]) assert.equal(v, pkg.version);
 console.log("All checks passed");
