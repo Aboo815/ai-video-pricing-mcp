@@ -13,9 +13,9 @@
       "max_seconds": 30,
       "note": null,
       "tiers": [
-        { "resolution": "720p", "official": 0.253, "sub_account": 0.177, "volume_deal": 0.0589 },
-        { "resolution": "1080p", "official": 0.622, "sub_account": null, "volume_deal": 0.1514 },
-        { "resolution": "4k", "official": 1.01, "sub_account": null, "volume_deal": 0.2341 }
+        { "resolution": "720p", "official": 0.253, "enterprise_direct": 0.177, "volume_deal": 0.0589 },
+        { "resolution": "1080p", "official": 0.622, "enterprise_direct": null, "volume_deal": 0.1514 },
+        { "resolution": "4k", "official": 1.01, "enterprise_direct": null, "volume_deal": 0.2341 }
       ]
     },
     {
@@ -28,8 +28,8 @@
       "max_seconds": 30,
       "note": "Official API listed as coming soon; official figure is the list price.",
       "tiers": [
-        { "resolution": "720p", "official": 0.102, "sub_account": null, "volume_deal": 0.0112 },
-        { "resolution": "1080p", "official": 0.204, "sub_account": null, "volume_deal": 0.0435 }
+        { "resolution": "720p", "official": 0.102, "enterprise_direct": null, "volume_deal": 0.0112 },
+        { "resolution": "1080p", "official": 0.204, "enterprise_direct": null, "volume_deal": 0.0435 }
       ]
     },
     {
@@ -42,10 +42,10 @@
       "max_seconds": 30,
       "note": null,
       "tiers": [
-        { "resolution": "480p", "official": 0.104, "sub_account": 0.0714, "volume_deal": 0.0322 },
-        { "resolution": "720p", "official": 0.231, "sub_account": null, "volume_deal": 0.0435 },
-        { "resolution": "1080p", "official": 0.569, "sub_account": null, "volume_deal": 0.1107 },
-        { "resolution": "4k", "official": 0.914, "sub_account": null, "volume_deal": 0.1963 }
+        { "resolution": "480p", "official": 0.104, "enterprise_direct": 0.0714, "volume_deal": 0.0322 },
+        { "resolution": "720p", "official": 0.231, "enterprise_direct": null, "volume_deal": 0.0435 },
+        { "resolution": "1080p", "official": 0.569, "enterprise_direct": null, "volume_deal": 0.1107 },
+        { "resolution": "4k", "official": 0.914, "enterprise_direct": null, "volume_deal": 0.1963 }
       ]
     },
     {
@@ -58,10 +58,10 @@
       "max_seconds": 30,
       "note": "Volume Deal price is per clip, the same for any length up to 30 s.",
       "tiers": [
-        { "resolution": "480p", "official": 0.104, "sub_account": null, "volume_deal": 0.561 },
-        { "resolution": "720p", "official": 0.231, "sub_account": null, "volume_deal": 0.701 },
-        { "resolution": "1080p", "official": 0.569, "sub_account": null, "volume_deal": 0.981 },
-        { "resolution": "4k", "official": 0.914, "sub_account": null, "volume_deal": 1.262 }
+        { "resolution": "480p", "official": 0.104, "enterprise_direct": null, "volume_deal": 0.561 },
+        { "resolution": "720p", "official": 0.231, "enterprise_direct": null, "volume_deal": 0.701 },
+        { "resolution": "1080p", "official": 0.569, "enterprise_direct": null, "volume_deal": 0.981 },
+        { "resolution": "4k", "official": 0.914, "enterprise_direct": null, "volume_deal": 1.262 }
       ]
     },
     {
@@ -74,8 +74,8 @@
       "max_seconds": 30,
       "note": null,
       "tiers": [
-        { "resolution": "480p", "official": 0.068, "sub_account": 0.051, "volume_deal": 0.021 },
-        { "resolution": "720p", "official": 0.151, "sub_account": null, "volume_deal": 0.0294 }
+        { "resolution": "480p", "official": 0.068, "enterprise_direct": 0.051, "volume_deal": 0.021 },
+        { "resolution": "720p", "official": 0.151, "enterprise_direct": null, "volume_deal": 0.0294 }
       ]
     },
     {
@@ -88,10 +88,10 @@
       "max_seconds": 15,
       "note": null,
       "tiers": [
-        { "resolution": "480p", "official": 0.068, "sub_account": 0.0469, "volume_deal": 0.0196 },
-        { "resolution": "720p", "official": 0.151, "sub_account": null, "volume_deal": 0.0322 },
-        { "resolution": "1080p", "official": 0.374, "sub_account": null, "volume_deal": 0.0673 },
-        { "resolution": "4k", "official": 0.778, "sub_account": null, "volume_deal": 0.1822 }
+        { "resolution": "480p", "official": 0.068, "enterprise_direct": 0.0469, "volume_deal": 0.0196 },
+        { "resolution": "720p", "official": 0.151, "enterprise_direct": null, "volume_deal": 0.0322 },
+        { "resolution": "1080p", "official": 0.374, "enterprise_direct": null, "volume_deal": 0.0673 },
+        { "resolution": "4k", "official": 0.778, "enterprise_direct": null, "volume_deal": 0.1822 }
       ]
     },
     {
@@ -104,8 +104,8 @@
       "max_seconds": 15,
       "note": null,
       "tiers": [
-        { "resolution": "480p", "official": 0.0544, "sub_account": null, "volume_deal": 0.014 },
-        { "resolution": "720p", "official": 0.121, "sub_account": null, "volume_deal": 0.021 }
+        { "resolution": "480p", "official": 0.0544, "enterprise_direct": null, "volume_deal": 0.014 },
+        { "resolution": "720p", "official": 0.121, "enterprise_direct": null, "volume_deal": 0.021 }
       ]
     },
     {
@@ -118,8 +118,8 @@
       "max_seconds": 15,
       "note": null,
       "tiers": [
-        { "resolution": "480p", "official": 0.034, "sub_account": 0.0134, "volume_deal": 0.0126 },
-        { "resolution": "720p", "official": 0.0756, "sub_account": null, "volume_deal": 0.0196 }
+        { "resolution": "480p", "official": 0.034, "enterprise_direct": 0.0134, "volume_deal": 0.0126 },
+        { "resolution": "720p", "official": 0.0756, "enterprise_direct": null, "volume_deal": 0.0196 }
       ]
     },
     {
@@ -132,9 +132,9 @@
       "max_seconds": 45,
       "note": null,
       "tiers": [
-        { "resolution": "480p", "official": 0.05, "sub_account": null, "volume_deal": 0.014 },
-        { "resolution": "720p", "official": 0.1, "sub_account": 0.085, "volume_deal": 0.028 },
-        { "resolution": "1080p", "official": 0.2, "sub_account": null, "volume_deal": 0.0491 }
+        { "resolution": "480p", "official": 0.05, "enterprise_direct": null, "volume_deal": 0.014 },
+        { "resolution": "720p", "official": 0.1, "enterprise_direct": 0.085, "volume_deal": 0.028 },
+        { "resolution": "1080p", "official": 0.2, "enterprise_direct": null, "volume_deal": 0.0491 }
       ]
     },
     {
@@ -147,9 +147,9 @@
       "max_seconds": 30,
       "note": "Official figure is an approximate list price.",
       "tiers": [
-        { "resolution": "480p", "official": null, "sub_account": null, "volume_deal": 0.0199 },
-        { "resolution": "720p", "official": 0.085, "sub_account": 0.06, "volume_deal": 0.0227 },
-        { "resolution": "1080p", "official": null, "sub_account": null, "volume_deal": 0.0645 }
+        { "resolution": "480p", "official": null, "enterprise_direct": null, "volume_deal": 0.0199 },
+        { "resolution": "720p", "official": 0.085, "enterprise_direct": 0.06, "volume_deal": 0.0227 },
+        { "resolution": "1080p", "official": null, "enterprise_direct": null, "volume_deal": 0.0645 }
       ]
     },
     {
@@ -162,9 +162,9 @@
       "max_seconds": 15,
       "note": "480p is the Lite tier.",
       "tiers": [
-        { "resolution": "480p", "official": null, "sub_account": 0.02, "volume_deal": null },
-        { "resolution": "768p", "official": 0.08, "sub_account": 0.064, "volume_deal": null },
-        { "resolution": "2k", "official": 0.13, "sub_account": 0.104, "volume_deal": null }
+        { "resolution": "480p", "official": null, "enterprise_direct": 0.02, "volume_deal": null },
+        { "resolution": "768p", "official": 0.08, "enterprise_direct": 0.064, "volume_deal": null },
+        { "resolution": "2k", "official": 0.13, "enterprise_direct": 0.104, "volume_deal": null }
       ]
     }
   ]

@@ -6,7 +6,7 @@ An open-source [Model Context Protocol](https://modelcontextprotocol.io) server 
 - Runs locally with one `npx` command
 - Read-only: it never calls a video API or spends money
 
-**Pricing channel:** Direct official sub-account access (per-second billing, no waitlist, low-threshold paid testing)
+**Pricing channel:** Enterprise Direct / Direct official channel (per-second billing, no waitlist, low-threshold paid testing)
 
 **Current prices:** https://pricing.pxrouter.com/?utm_source=mcp&utm_medium=tool&utm_campaign=pricing
 
@@ -65,7 +65,7 @@ Lists unit prices, with optional filters.
 
 ### `estimate_video_cost`
 
-Calculates the total for a batch, compares models and shows what an official sub-account saves against official retail.
+Calculates the total for a batch, compares models and shows what Enterprise Direct saves against official retail.
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
@@ -77,18 +77,18 @@ Calculates the total for a batch, compares models and shows what an official sub
 Example result for `count: 100, duration_seconds: 5, resolution: "720p", model: "wan"`:
 
 ```text
-Official sub-account channel: Direct official sub-account access (per-second billing, no waitlist, low-threshold paid testing)
+Channel: Enterprise Direct / Direct official channel (per-second billing, no waitlist, low-threshold paid testing)
 Prices: USD, updated 2026-12-21 (bundled price table)
 Job: 100 video(s) x 5 s at 720p = 500 s of output
 
-| Model | Official retail | Official sub-account | Sub-account saving | Volume Deal |
+| Model | Official retail | Enterprise Direct | Enterprise Direct saving | Volume Deal |
 |---|---|---|---|---|
 | Wan 3.0 | $42.50 | $30.00 (save 29%) | $12.50 | $11.35 (save 73%) |
 | HappyWan (Wan 4.0) | $50.00 | $42.50 (save 15%) | $7.50 | $14.00 (save 72%) |
 
-Lowest with an official sub-account: Wan 3.0 at $30.00, $12.50 less than official retail ($42.50).
+Lowest on Enterprise Direct: Wan 3.0 at $30.00, $12.50 less than official retail ($42.50).
 Lowest on Volume Deal: Wan 3.0 at $11.35.
-Volume Deal is a separate PxRouter line, not the sub-account line: public-URL assets only, no official task ID.
+Volume Deal is a separate PxRouter line, not Enterprise Direct: public-URL assets only, no official task ID.
 - Wan 3.0: Official figure is an approximate list price.
 
 Estimate for 16:9 output without video input; the price shown at order time applies.
@@ -101,8 +101,8 @@ https://pricing.pxrouter.com/?utm_source=mcp&utm_medium=tool&utm_campaign=pricin
 | Column | Meaning |
 |---|---|
 | Official retail | The vendor's list price converted to USD per second (16:9, no video input). For reference. |
-| Official sub-account | PxRouter's "Enterprise Direct" price. Direct official sub-account access (per-second billing, no waitlist, low-threshold paid testing). |
-| Volume Deal | A separate, lower-priced PxRouter line. It is not the sub-account line: it accepts public-URL assets only and returns no official task ID. |
+| Enterprise Direct | Enterprise Direct / Direct official channel (per-second billing, no waitlist, low-threshold paid testing). |
+| Volume Deal | A separate, lower-priced PxRouter line. It is not Enterprise Direct: it accepts public-URL assets only and returns no official task ID. |
 
 A `-` means PxRouter does not publish a price for that combination. The price shown at order time always applies.
 
@@ -127,7 +127,7 @@ To update prices, edit `pricing.json` (USD per second, `null` when no price is p
 
 ## Affiliation
 
-This project is maintained for [PxRouter](https://pricing.pxrouter.com/?utm_source=mcp&utm_medium=tool&utm_campaign=pricing), which sells the sub-account and Volume Deal access it lists. Model names belong to their respective owners.
+This project is maintained for [PxRouter](https://pricing.pxrouter.com/?utm_source=mcp&utm_medium=tool&utm_campaign=pricing), which sells the Enterprise Direct and Volume Deal access it lists. Model names belong to their respective owners.
 
 ## License
 
