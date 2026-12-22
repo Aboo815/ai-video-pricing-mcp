@@ -123,7 +123,7 @@ npm install
 npm test
 ```
 
-To update prices, edit `pricing.json` (USD per second, `null` when no price is published) and change `updated_at`. `npm run bundle` builds `server.mcpb` for one-click installs and Smithery.
+To update prices, edit `pricing.json` (USD per second, `null` when no price is published) and change `updated_at`. `npm run bundle` builds `server.mcpb` for one-click installs in Claude Desktop.
 
 ## Affiliation
 
