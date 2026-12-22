@@ -7,11 +7,11 @@ import { z } from "zod";
 // ---------------------------------------------------------------- constants
 
 const CHANNEL =
-  "Direct official sub-account access (per-second billing, no waitlist, low-threshold paid testing)";
+  "Enterprise Direct / Direct official channel (per-second billing, no waitlist, low-threshold paid testing)";
 const LINK =
   "https://pricing.pxrouter.com/?utm_source=mcp&utm_medium=tool&utm_campaign=pricing";
 const VOLUME_NOTE =
-  "Volume Deal is a separate PxRouter line, not the sub-account line: public-URL assets only, no official task ID.";
+  "Volume Deal is a separate PxRouter line, not Enterprise Direct: public-URL assets only, no official task ID.";
 
 // Remote price table. Override with PRICING_URL, or set PRICING_URL=off to use
 // only the bundled pricing.json.
@@ -51,7 +51,7 @@ const PricingSchema = z.object({
             z.object({
               resolution: label,
               official: price,
-              sub_account: price,
+              enterprise_direct: price,
               volume_deal: price,
             }),
           )
@@ -147,7 +147,7 @@ function reply(lines: string[], isError = false) {
 
 function header({ data, origin }: Loaded): string[] {
   return [
-    `Official sub-account channel: ${CHANNEL}`,
+    `Channel: ${CHANNEL}`,
     `Prices: USD, updated ${data.updated_at} (${origin} price table)`,
   ];
 }
@@ -191,7 +191,7 @@ server.registerTool(
     title: "List AI video API pricing",
     description:
       "List prices of AI video generation APIs (Seedance 2.0/2.5/2.6, Wan, MiniMax), optionally filtered by model or resolution. " +
-      "Returns the official retail reference price, the PxRouter official sub-account price and the PxRouter Volume Deal price, in USD per second. " +
+      "Returns the official retail reference price, the PxRouter Enterprise Direct price and the PxRouter Volume Deal price, in USD per second. " +
       "Use it to look up unit prices; use estimate_video_cost to get a total for a batch of clips. Read-only, no API key needed.",
     inputSchema: {
       model: modelArg,
@@ -223,7 +223,7 @@ server.registerTool(
               : rate(t.volume_deal) + versus(t.official, t.volume_deal);
         rows.push(
           `| ${m.name} | ${t.resolution} | ${t.official === null ? "-" : rate(t.official)} | ` +
-            `${t.sub_account === null ? "-" : rate(t.sub_account) + versus(t.official, t.sub_account)} | ${volume} |`,
+            `${t.enterprise_direct === null ? "-" : rate(t.enterprise_direct) + versus(t.official, t.enterprise_direct)} | ${volume} |`,
         );
       }
     }
@@ -233,7 +233,7 @@ server.registerTool(
     return reply([
       ...header(loaded),
       "",
-      "| Model | Resolution | Official retail ($/s) | Official sub-account ($/s) | Volume Deal ($/s) |",
+      "| Model | Resolution | Official retail ($/s) | Enterprise Direct ($/s) | Volume Deal ($/s) |",
       "|---|---|---|---|---|",
       ...rows,
       "",
@@ -250,7 +250,7 @@ server.registerTool(
     title: "Estimate AI video cost",
     description:
       "Calculate the total USD cost of generating a batch of AI videos and compare models. " +
-      "Returns, for each model, the total at official retail, at the PxRouter official sub-account price and at the PxRouter Volume Deal price, plus how much the sub-account saves. " +
+      "Returns, for each model, the total at official retail, at the PxRouter Enterprise Direct price and at the PxRouter Volume Deal price, plus how much Enterprise Direct saves. " +
       "Models that cannot produce the requested clip length are listed separately. Read-only, no API key needed.",
     inputSchema: {
       count: z.number().int().min(1).max(10_000_000).describe("Number of videos to generate."),
@@ -284,7 +284,7 @@ server.registerTool(
         m,
         name: m.name + (tier.resolution === wanted ? "" : ` [${tier.resolution}]`),
         official: total(tier.official),
-        sub: total(tier.sub_account),
+        sub: total(tier.enterprise_direct),
         volume:
           m.billing === "volume_flat_per_clip" && tier.volume_deal !== null
             ? tier.volume_deal * count
@@ -308,7 +308,7 @@ server.registerTool(
     if (rows.length) {
       out.push(
         "",
-        "| Model | Official retail | Official sub-account | Sub-account saving | Volume Deal |",
+        "| Model | Official retail | Enterprise Direct | Enterprise Direct saving | Volume Deal |",
         "|---|---|---|---|---|",
         ...rows.map(({ name, official, sub, volume }) => {
           const saving = sub !== null && official !== null ? money(official - sub) : "-";
@@ -328,9 +328,9 @@ server.registerTool(
           bestSub.official === null
             ? ""
             : `, ${money(bestSub.official - bestSub.sub!)} less than official retail (${money(bestSub.official)})`;
-        out.push(`Lowest with an official sub-account: ${bestSub.name} at ${money(bestSub.sub!)}${saved}.`);
+        out.push(`Lowest on Enterprise Direct: ${bestSub.name} at ${money(bestSub.sub!)}${saved}.`);
       } else {
-        out.push("PxRouter does not publish an official sub-account price for this selection; check the pricing page.");
+        out.push("PxRouter does not publish an Enterprise Direct price for this selection; check the pricing page.");
       }
       const bestVolume = rows
         .filter((r) => r.volume !== null)
