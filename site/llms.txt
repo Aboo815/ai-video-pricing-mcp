@@ -163,3 +163,10 @@ No. Failed tasks are fully refunded. Completed video tasks are billed at the lis
 - [Free cost tools](https://pricing.pxrouter.com/tools/): AI video cost calculator
 - [Video price table (JSON)](https://pricing.pxrouter.com/pricing.json): machine-readable per-second prices
 - [MCP server](https://github.com/Aboo815/ai-video-pricing-mcp): look up prices and estimate costs in Cursor or Claude Desktop
+
+## Seedance prices in other languages
+
+- [Seedance API 料金表 (Japanese)](https://pricing.pxrouter.com/ja/seedance-api/): price per second by model and resolution, limits, request example
+- [Seedance API 가격표 (Korean)](https://pricing.pxrouter.com/ko/seedance-api/): price per second by model and resolution, limits, request example
+- [Цены на Seedance API (Russian)](https://pricing.pxrouter.com/ru/seedance-api/): price per second by model and resolution, limits, request example
+- [AI video cost calculator](https://pricing.pxrouter.com/tools/receipt/): cost including retakes; also in Chinese, Japanese, Korean, Russian, Portuguese and Vietnamese
