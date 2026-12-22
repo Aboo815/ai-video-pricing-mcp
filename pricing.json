@@ -1,0 +1,171 @@
+{
+  "updated_at": "2026-12-21",
+  "currency": "USD",
+  "source": "https://pricing.pxrouter.com/",
+  "models": [
+    {
+      "id": "seedance-2.6",
+      "name": "Seedance 2.6",
+      "vendor": "ByteDance",
+      "aliases": ["seedance-2.6-yh"],
+      "billing": "per_second",
+      "min_seconds": 4,
+      "max_seconds": 30,
+      "note": null,
+      "tiers": [
+        { "resolution": "720p", "official": 0.253, "sub_account": 0.177, "volume_deal": 0.0589 },
+        { "resolution": "1080p", "official": 0.622, "sub_account": null, "volume_deal": 0.1514 },
+        { "resolution": "4k", "official": 1.01, "sub_account": null, "volume_deal": 0.2341 }
+      ]
+    },
+    {
+      "id": "seedance-2.6-flash",
+      "name": "Seedance 2.6 Flash",
+      "vendor": "ByteDance",
+      "aliases": ["seedance-2.6-flash-yh"],
+      "billing": "per_second",
+      "min_seconds": 4,
+      "max_seconds": 30,
+      "note": "Official API listed as coming soon; official figure is the list price.",
+      "tiers": [
+        { "resolution": "720p", "official": 0.102, "sub_account": null, "volume_deal": 0.0112 },
+        { "resolution": "1080p", "official": 0.204, "sub_account": null, "volume_deal": 0.0435 }
+      ]
+    },
+    {
+      "id": "seedance-2.5",
+      "name": "Seedance 2.5",
+      "vendor": "ByteDance",
+      "aliases": ["seedance-2.5-yh"],
+      "billing": "per_second",
+      "min_seconds": 4,
+      "max_seconds": 30,
+      "note": null,
+      "tiers": [
+        { "resolution": "480p", "official": 0.104, "sub_account": 0.0714, "volume_deal": 0.0322 },
+        { "resolution": "720p", "official": 0.231, "sub_account": null, "volume_deal": 0.0435 },
+        { "resolution": "1080p", "official": 0.569, "sub_account": null, "volume_deal": 0.1107 },
+        { "resolution": "4k", "official": 0.914, "sub_account": null, "volume_deal": 0.1963 }
+      ]
+    },
+    {
+      "id": "seedance-2.5-flat",
+      "name": "Seedance 2.5 (30 s flat rate)",
+      "vendor": "ByteDance",
+      "aliases": ["seedance-2.5-deal2-yh"],
+      "billing": "volume_flat_per_clip",
+      "min_seconds": 4,
+      "max_seconds": 30,
+      "note": "Volume Deal price is per clip, the same for any length up to 30 s.",
+      "tiers": [
+        { "resolution": "480p", "official": 0.104, "sub_account": null, "volume_deal": 0.561 },
+        { "resolution": "720p", "official": 0.231, "sub_account": null, "volume_deal": 0.701 },
+        { "resolution": "1080p", "official": 0.569, "sub_account": null, "volume_deal": 0.981 },
+        { "resolution": "4k", "official": 0.914, "sub_account": null, "volume_deal": 1.262 }
+      ]
+    },
+    {
+      "id": "seedance-2.5-flash",
+      "name": "Seedance 2.5 Flash",
+      "vendor": "ByteDance",
+      "aliases": [],
+      "billing": "per_second",
+      "min_seconds": 4,
+      "max_seconds": 30,
+      "note": null,
+      "tiers": [
+        { "resolution": "480p", "official": 0.068, "sub_account": 0.051, "volume_deal": 0.021 },
+        { "resolution": "720p", "official": 0.151, "sub_account": null, "volume_deal": 0.0294 }
+      ]
+    },
+    {
+      "id": "seedance-2.0",
+      "name": "Seedance 2.0",
+      "vendor": "ByteDance",
+      "aliases": [],
+      "billing": "per_second",
+      "min_seconds": 4,
+      "max_seconds": 15,
+      "note": null,
+      "tiers": [
+        { "resolution": "480p", "official": 0.068, "sub_account": 0.0469, "volume_deal": 0.0196 },
+        { "resolution": "720p", "official": 0.151, "sub_account": null, "volume_deal": 0.0322 },
+        { "resolution": "1080p", "official": 0.374, "sub_account": null, "volume_deal": 0.0673 },
+        { "resolution": "4k", "official": 0.778, "sub_account": null, "volume_deal": 0.1822 }
+      ]
+    },
+    {
+      "id": "seedance-2.0-fast",
+      "name": "Seedance 2.0 Fast",
+      "vendor": "ByteDance",
+      "aliases": ["seedance-2.0-fast-yh"],
+      "billing": "per_second",
+      "min_seconds": 4,
+      "max_seconds": 15,
+      "note": null,
+      "tiers": [
+        { "resolution": "480p", "official": 0.0544, "sub_account": null, "volume_deal": 0.014 },
+        { "resolution": "720p", "official": 0.121, "sub_account": null, "volume_deal": 0.021 }
+      ]
+    },
+    {
+      "id": "seedance-2.0-mini",
+      "name": "Seedance 2.0 Mini",
+      "vendor": "ByteDance",
+      "aliases": ["seedance-2.0-mini-yh"],
+      "billing": "per_second",
+      "min_seconds": 4,
+      "max_seconds": 15,
+      "note": null,
+      "tiers": [
+        { "resolution": "480p", "official": 0.034, "sub_account": 0.0134, "volume_deal": 0.0126 },
+        { "resolution": "720p", "official": 0.0756, "sub_account": null, "volume_deal": 0.0196 }
+      ]
+    },
+    {
+      "id": "wan-4.0",
+      "name": "HappyWan (Wan 4.0)",
+      "vendor": "Alibaba",
+      "aliases": ["wan4-yh", "wan4"],
+      "billing": "per_second",
+      "min_seconds": 4,
+      "max_seconds": 45,
+      "note": null,
+      "tiers": [
+        { "resolution": "480p", "official": 0.05, "sub_account": null, "volume_deal": 0.014 },
+        { "resolution": "720p", "official": 0.1, "sub_account": 0.085, "volume_deal": 0.028 },
+        { "resolution": "1080p", "official": 0.2, "sub_account": null, "volume_deal": 0.0491 }
+      ]
+    },
+    {
+      "id": "wan-3.0",
+      "name": "Wan 3.0",
+      "vendor": "Alibaba",
+      "aliases": ["wan3-yh", "wan3"],
+      "billing": "per_second",
+      "min_seconds": 2,
+      "max_seconds": 30,
+      "note": "Official figure is an approximate list price.",
+      "tiers": [
+        { "resolution": "480p", "official": null, "sub_account": null, "volume_deal": 0.0199 },
+        { "resolution": "720p", "official": 0.085, "sub_account": 0.06, "volume_deal": 0.0227 },
+        { "resolution": "1080p", "official": null, "sub_account": null, "volume_deal": 0.0645 }
+      ]
+    },
+    {
+      "id": "minimax-h3",
+      "name": "MiniMax Hailuo H3",
+      "vendor": "MiniMax",
+      "aliases": ["minimax-h3"],
+      "billing": "per_second",
+      "min_seconds": null,
+      "max_seconds": 15,
+      "note": "480p is the Lite tier.",
+      "tiers": [
+        { "resolution": "480p", "official": null, "sub_account": 0.02, "volume_deal": null },
+        { "resolution": "768p", "official": 0.08, "sub_account": 0.064, "volume_deal": null },
+        { "resolution": "2k", "official": 0.13, "sub_account": 0.104, "volume_deal": null }
+      ]
+    }
+  ]
+}

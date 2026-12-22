@@ -1,0 +1,20 @@
+{
+  "manifest_version": "0.3",
+  "name": "ai-video-pricing-mcp",
+  "display_name": "AI Video API Pricing",
+  "version": "1.0.0",
+  "description": "Look up and estimate per-second costs of AI video generation APIs (Seedance, Wan, MiniMax).",
+  "author": { "name": "PxRouter", "url": "https://pricing.pxrouter.com/" },
+  "license": "MIT",
+  "keywords": ["ai-video", "pricing", "seedance", "wan", "minimax"],
+  "server": {
+    "type": "node",
+    "entry_point": "dist/index.js",
+    "mcp_config": { "command": "node", "args": ["${__dirname}/dist/index.js"] }
+  },
+  "tools": [
+    { "name": "list_video_api_pricing", "description": "List per-second prices by model or resolution." },
+    { "name": "estimate_video_cost", "description": "Estimate the total cost of a batch of videos and compare models." }
+  ],
+  "compatibility": { "runtimes": { "node": ">=18" } }
+}
