@@ -50,7 +50,7 @@ const out=el("div");out.setAttribute("aria-live","polite");
 const toc=el("details");toc.append(el("summary","",t[9]));const list=el("div");toc.append(list);
 const share=el("button","pxq-s",t[10]);share.type="button";
 const key=el("p","pxq-k",t[13].replace("{k}",/Mac/.test(navigator.platform)?"⌘D":"Ctrl+D"));
-box.append(x,toc,h,group(t[2],RES,res,v=>v==="4k"?"4K":v,v=>res=v),group(t[3],SEC,sec,v=>v+(lang==="vi"?" ":"")+t[4],v=>sec=v),out,share,key);
+box.append(x,toc,h,group(t[2],RES,res,v=>v==="4k"?"4K":v,v=>res=v),group(t[3],SEC,sec,v=>v+(lang==="vi"?" ":"")+t[4],v=>sec=v),out,key,share);
 D.body.append(btn,box);
 const fx=u=>window.PX&&PX.fx?PX.fx(u):"$"+(u<1?u.toFixed(3):u.toFixed(2));
 function draw(){
