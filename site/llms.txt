@@ -2,7 +2,7 @@
 
 > PxRouter compares official and PxRouter prices for AI video, image, speech and large language model APIs, and provides Enterprise Direct access (direct official channel) to them. It serves AI developers, short-drama studios and advertising agencies worldwide. Models include Seedance 2.0 / 2.5 / 2.6, Wan, Kling, MiniMax, DeepSeek, Claude, Grok and GLM. Most video models are billed per second, and failed tasks are fully refunded.
 
-Prices updated: 2026-12-21. All prices are in USD; the site converts at 1 USD = 6.67 CNY. The price shown at order time applies.
+Prices updated: 2026-12-23. All prices are in USD; the site converts at 1 USD = 6.67 CNY. The price shown at order time applies.
 
 ### Key facts
 
@@ -25,8 +25,8 @@ PxRouter publishes two lines. **Enterprise Direct** is the direct official chann
 | Seedance 2.6 Flash | 720p | $0.1020 | - | - | $0.0112 |
 | Seedance 2.6 Flash | 1080p | $0.2040 | - | - | $0.0435 |
 | Seedance 2.5 | 480p | $0.1040 | $0.0714 | 31% | $0.0322 |
-| Seedance 2.5 | 720p | $0.2310 | - | - | $0.0435 |
-| Seedance 2.5 | 1080p | $0.5690 | - | - | $0.1107 |
+| Seedance 2.5 | 720p | $0.2310 | $0.1587 | 31% | $0.0435 |
+| Seedance 2.5 | 1080p | $0.5690 | $0.3927 | 31% | $0.1107 |
 | Seedance 2.5 | 4K | $0.9140 | - | - | $0.1963 |
 | Seedance 2.5 Flash | 480p | $0.0680 | $0.0510 | 25% | $0.0210 |
 | Seedance 2.5 Flash | 720p | $0.1510 | - | - | $0.0294 |
@@ -97,7 +97,7 @@ MiniMax Speech 2.8 HD is billed per 1M characters: official $100.00, Enterprise 
 
 #### How to reduce Seedance 2.5 API cost?
 
-1. Use Enterprise Direct instead of retail. At 480p it costs $0.0714 per second versus $0.104 official, a 31% saving.
+1. Use Enterprise Direct instead of retail. It costs $0.0714 per second at 480p, $0.1587 at 720p and $0.3927 at 1080p, about 31% below official list prices.
 2. Draft at a low resolution or on Seedance 2.5 Flash ($0.0510 per second at 480p on Enterprise Direct), then render only approved shots at full quality.
 3. Consider Volume Deal for batch work that needs only public-URL assets and no official task ID. Seedance 2.5 starts at $0.0322 per second at 480p.
 4. For long clips, compare the flat rate: $0.561 per 480p video of any length up to 30 s. It beats the Volume Deal per-second price for clips of 18 s or longer.
@@ -162,6 +162,7 @@ No. Failed tasks are fully refunded. Completed video tasks are billed at the lis
 - [Credits or per-second?](https://pricing.pxrouter.com/guides/credits-vs-per-second/): how to compare Seedance 2.5 prices
 - [Free cost tools](https://pricing.pxrouter.com/tools/): AI video cost calculator
 - [Video price table (JSON)](https://pricing.pxrouter.com/pricing.json): machine-readable per-second prices
+- [n8n workflow template](https://github.com/Aboo815/n8n-seedance-bulk-product-videos): bulk e-commerce product videos from Google Sheets to Seedance 2.5 to Google Drive
 - [MCP server](https://github.com/Aboo815/ai-video-pricing-mcp): look up prices and estimate costs in Cursor or Claude Desktop
 
 ## Seedance prices in other languages
