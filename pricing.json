@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-23",
   "currency": "USD",
   "source": "https://pricing.pxrouter.com/",
   "models": [
@@ -43,8 +43,8 @@
       "note": null,
       "tiers": [
         { "resolution": "480p", "official": 0.104, "enterprise_direct": 0.0714, "volume_deal": 0.0322 },
-        { "resolution": "720p", "official": 0.231, "enterprise_direct": null, "volume_deal": 0.0435 },
-        { "resolution": "1080p", "official": 0.569, "enterprise_direct": null, "volume_deal": 0.1107 },
+        { "resolution": "720p", "official": 0.231, "enterprise_direct": 0.1587, "volume_deal": 0.0435 },
+        { "resolution": "1080p", "official": 0.569, "enterprise_direct": 0.3927, "volume_deal": 0.1107 },
         { "resolution": "4k", "official": 0.914, "enterprise_direct": null, "volume_deal": 0.1963 }
       ]
     },
