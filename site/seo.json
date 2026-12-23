@@ -1,0 +1,66 @@
+{
+  "_about": "Read live by pricing.pxrouter.com. Per path: title, description, heading, faq[{q,a,must?}]. Plain text only. An FAQ item is hidden when any string in 'must' is no longer on the page, so old prices never show.",
+  "updated": "2026-12-23",
+  "pages": {
+    "/models/seedance-2-6/": {
+      "heading": "Seedance 2.6 cost per video, per minute and API key",
+      "faq": [
+        {"q": "How much does Seedance 2.6 cost per video?", "a": "At 720p, a 5-second video costs about $0.294 and a 10-second video about $0.589. At 1080p the same clips cost about $0.757 and $1.51. You pay for the seconds you generate, and failed tasks are refunded.", "must": ["$0.294", "$0.589", "$0.757", "$1.51"]},
+        {"q": "How much does Seedance 2.6 cost per minute?", "a": "60 seconds of 720p footage costs about $3.53 at $0.0589 per second. One request can be up to 30 seconds, so a one-minute video needs at least two requests. Allow extra for retakes.", "must": ["$0.0589"]},
+        {"q": "How do I get a Seedance 2.6 API key?", "a": "Create a PxRouter account, top up from $3, then create a key in the console and send it as a Bearer token. There is no free key; the $3 is balance you spend on your own tests.", "must": ["$3"]}
+      ]
+    },
+    "/models/seedance-2-6-flash/": {
+      "heading": "Seedance 2.6 Flash cost per video and per minute",
+      "faq": [
+        {"q": "How much does Seedance 2.6 Flash cost per video?", "a": "A 5-second 720p video costs about $0.0561 and a 10-second one about $0.112. At 1080p they cost about $0.217 and $0.435.", "must": ["$0.0561", "$0.112", "$0.217", "$0.435"]},
+        {"q": "How much does one minute of Seedance 2.6 Flash cost?", "a": "About $0.67 for 60 seconds at 720p, or about $2.61 at 1080p, before retakes.", "must": ["$0.0112", "$0.0435"]},
+        {"q": "Is Seedance 2.6 Flash the cheapest Seedance API on this site?", "a": "Yes, by per-second price at 720p: $0.0112, compared with $0.0589 for Seedance 2.6. A practical approach is to draft in Flash and render the final version in Seedance 2.6.", "must": ["$0.0112"]}
+      ]
+    },
+    "/models/seedance-2-5/": {
+      "heading": "Seedance 2.5 cost per video, per minute and API key",
+      "faq": [
+        {"q": "How much does Seedance 2.5 cost per video?", "a": "A 5-second video costs about $0.161 at 480p, $0.217 at 720p and $0.554 at 1080p. A 10-second video costs about twice as much.", "must": ["$0.161", "$0.217", "$0.554"]},
+        {"q": "How much does Seedance 2.5 cost per minute?", "a": "60 seconds costs about $1.93 at 480p, $2.61 at 720p and $6.65 at 1080p, before retakes. One request can be up to 30 seconds.", "must": ["$0.0322", "$0.0435", "$0.111"]},
+        {"q": "What is the cheapest way to use the Seedance 2.5 API?", "a": "It depends on clip length. For short clips, pay per second. For a full 30-second clip, compare the 30-second flat rate, which is priced per video and listed on its own page under Other models.", "must": ["30 s flat rate"]},
+        {"q": "How do I get a Seedance 2.5 API key?", "a": "Create a PxRouter account, top up from $3, then create a key in the console and send it as a Bearer token. There is no free key; the $3 is balance you spend on your own tests.", "must": ["$3"]}
+      ]
+    },
+    "/models/seedance-2-5-deal/": {
+      "heading": "When the 30-second flat rate is cheaper",
+      "faq": [
+        {"q": "Is the flat rate the cheapest Seedance 2.5 API option for 30-second videos?", "a": "Yes, compared with the per-second price on this site. At 720p, a 30-second clip is $0.701 on the flat rate and about $1.31 when billed at $0.0435 per second. For clips of about 16 seconds or less at 720p, per-second billing costs less.", "must": ["$0.701"]}
+      ]
+    },
+    "/models/seedance-2-0/": {
+      "heading": "Seedance 2.0 cost per video and per minute",
+      "faq": [
+        {"q": "How much does Seedance 2.0 cost per video?", "a": "A 5-second video costs about $0.0981 at 480p, $0.161 at 720p and $0.336 at 1080p.", "must": ["$0.0981", "$0.161", "$0.336"]},
+        {"q": "How much does Seedance 2.0 cost per minute?", "a": "60 seconds costs about $1.18 at 480p, $1.93 at 720p and $4.04 at 1080p, before retakes.", "must": ["$0.0196", "$0.0322", "$0.0673"]}
+      ]
+    },
+    "/models/gpt-image-2-6/": {
+      "heading": "GPT Image 2.6 API cost at volume",
+      "faq": [
+        {"q": "How much do 100 or 1,000 GPT Image 2.6 images cost?", "a": "At $0.0150 per image, 100 images cost $1.50 and 1,000 images cost $15. The listed price covers both GPT Image 2.6 Flare and Sunburst.", "must": ["$0.0150"]}
+      ]
+    },
+    "/zh/models/seedance-2-6/": {
+      "heading": "Seedance 2.6 一条视频、一分钟多少钱",
+      "faq": [
+        {"q": "Seedance 2.6 生成一条视频多少钱？", "a": "720p 下，5 秒约 $0.294，10 秒约 $0.589；1080p 下，5 秒约 $0.757，10 秒约 $1.51。按生成的秒数计费，失败退款。", "must": ["$0.294", "$0.589", "$0.757", "$1.51"]},
+        {"q": "Seedance 2.6 生成一分钟视频多少钱？", "a": "720p 每秒 $0.0589，60 秒约 $3.53，不含重拍。单次最长 30 秒，一分钟至少要分两次生成。", "must": ["$0.0589"]},
+        {"q": "Seedance 2.6 API Key 怎么获取？", "a": "注册 PxRouter，最低充值 $3，在控制台创建 Key 即可调用。没有免费 Key，充值的 $3 就是你自己测试用的余额。", "must": ["$3"]}
+      ]
+    },
+    "/zh/models/seedance-2-5/": {
+      "heading": "Seedance 2.5 一条视频、一分钟多少钱",
+      "faq": [
+        {"q": "Seedance 2.5 生成一条视频多少钱？", "a": "5 秒视频：480p 约 $0.161，720p 约 $0.217，1080p 约 $0.554。10 秒约为两倍。", "must": ["$0.161", "$0.217", "$0.554"]},
+        {"q": "Seedance 2.5 生成一分钟视频多少钱？", "a": "60 秒：480p 约 $1.93，720p 约 $2.61，1080p 约 $6.65，不含重拍。单次最长 30 秒。", "must": ["$0.0322", "$0.0435", "$0.111"]},
+        {"q": "Seedance 2.5 API 怎么接入？", "a": "注册 PxRouter，最低充值 $3，创建 Key，再按接入文档调用。没有免费 Key，充值的 $3 就是你自己测试用的余额。", "must": ["$3"]}
+      ]
+    }
+  }
+}
