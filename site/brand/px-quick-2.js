@@ -40,7 +40,7 @@ const css=el("style");css.textContent=`
 .pxq-c{margin:0 0 12px;padding:14px;border-radius:14px;background:#4f46e5;color:#fff}.pxq-c>span{display:block;color:#e0e7ff;font-size:12px;font-weight:600}.pxq-c>a{display:inline-block;margin-top:2px;color:#fff;font-size:17px;font-weight:800;text-decoration:none}.pxq-c>a:hover{text-decoration:underline}
 .pxq-cp{color:#e0e7ff;font-size:13px}.pxq-cp b{display:block;color:#fff;font-size:32px;font-weight:800;line-height:1.15;letter-spacing:-.03em}
 .pxq-cb{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.pxq-cb button,.pxq-cb a{flex:1 1 auto;min-height:40px;padding:11px 10px;border:0;border-radius:10px;font-family:inherit;font-size:13px;font-weight:700;line-height:1.35;text-align:center;text-decoration:none;white-space:nowrap;cursor:pointer}.pxq-cb button{background:#3730a3;color:#fff}.pxq-cb a{background:#fff;color:#3730a3}
-.pxq [hidden]{display:none}.pxq-t{display:flex;gap:18px;margin:-4px 0 12px;padding-right:32px;border-bottom:1px solid #e2e8f0}
+.pxq [hidden]{display:none}.pxq-w .pxq-c{padding-top:16px}.pxq-w .pxq-x{top:20px;right:20px;color:#e0e7ff}.pxq-t{display:flex;gap:18px;margin:-4px 0 12px;padding-right:32px;border-bottom:1px solid #e2e8f0}
 .pxq-t button{padding:8px 0;margin-bottom:-1px;border:0;border-bottom:3px solid transparent;background:none;color:#475569;font-family:inherit;font-size:14px;font-weight:700;line-height:1.2;cursor:pointer;white-space:nowrap}
 .pxq-t button[aria-selected=true]{border-color:#4f46e5;color:#0f172a}
 .pxq-map ul{list-style:none;margin:0;padding:0}.pxq-map li{margin:0;padding:0}.pxq-map a{color:#0f172a;text-decoration:none}
@@ -87,7 +87,9 @@ function guide(){
  const n=D.getElementById("px-models");if(n){const d=el("details");d.append(el("summary","",n.querySelector("h2").textContent));n.querySelectorAll("ul").forEach(q=>{const c=q.cloneNode(true);c.className="pxq-a";d.append(c)});pg.append(d)}
  pg.append(toc);
  pg.addEventListener("click",e=>{const a=e.target.closest("a");if(a)ev("guide_click",{to:a.getAttribute("href")})})}
-box.append(x,tl,top,pg,pv);pv.append(h,group(t[2],RES,res,v=>v==="4k"?"4K":v,v=>res=v),group(t[3],SEC,sec,v=>v+(lang==="vi"?" ":"")+t[4],v=>sec=v),out,key,share);guide();pick(m0?1:0);
+box.append(x,tl,top,pg,pv);pv.append(h,group(t[2],RES,res,v=>v==="4k"?"4K":v,v=>res=v),group(t[3],SEC,sec,v=>v+(lang==="vi"?" ":"")+t[4],v=>sec=v),out,key,share);guide();const rail=D.getElementById("px-rail");if(rail){const d=rail.querySelector("details");if(d.querySelector("[aria-current]"))d.open=true;rail.addEventListener("click",e=>{const a=e.target.closest("a");if(a)ev("rail_click",{to:a.getAttribute("href")})})}
+const wide=()=>!!rail&&getComputedStyle(rail).display!=="none";function side(){const w=wide();tl.hidden=w;box.classList.toggle("pxq-w",w);btn.textContent=w?tab2:t[0];if(w)pick(1)}
+pick(m0?1:0);side();addEventListener("resize",side);
 D.body.append(btn,box);
 const fx=u=>window.PX&&PX.fx?PX.fx(u):"$"+(u<1?u.toFixed(3):u.toFixed(2));
 function draw(){
@@ -110,7 +112,7 @@ function draw(){
  tb.append(th,b);out.append(tb,el("p","",t[8]),el("p","",t[16]+" "+data.updated_at));
 }
 async function load(){if(data||loading)return;loading=1;try{const r=await fetch("/pricing.json");if(!r.ok)throw 0;data=await r.json();draw();cards()}catch(e){out.textContent="";out.append(el("p","",t[15]))}loading=0}
-function index(){list.textContent="";const seen=new Set;D.querySelectorAll("main .model-card .model-name,main h2").forEach(e=>{if(e.closest("#px-map,#px-models"))return;const s=e.textContent.trim();if(!e.offsetParent||!s||seen.has(s))return;seen.add(s);const b=el("button","",s);b.type="button";b.onclick=()=>{if(innerWidth<1880)show(false);const y=(e.closest(".model-card")||e).getBoundingClientRect().top+scrollY-90;scrollTo({top:y,behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})};list.append(b)});toc.hidden=!seen.size}
+function index(){list.textContent="";const seen=new Set;D.querySelectorAll("main .model-card .model-name,main h2").forEach(e=>{if(e.closest("#px-map,#px-models,#px-rail"))return;const s=e.textContent.trim();if(!e.offsetParent||!s||seen.has(s))return;seen.add(s);const b=el("button","",s);b.type="button";b.onclick=()=>{if(innerWidth<1880)show(false);const y=(e.closest(".model-card")||e).getBoundingClientRect().top+scrollY-90;scrollTo({top:y,behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})};list.append(b)});toc.hidden=!seen.size}
 toc.addEventListener("toggle",()=>{if(toc.open)index()});
 function show(on,user){box.hidden=!on;btn.hidden=on;btn.setAttribute("aria-expanded",on);if(on){index();load()}if(user){ls.set("px-quick",on?"1":"0");if(on){ev("quick_open");x.focus({preventScroll:true})}else btn.focus({preventScroll:true})}}
 btn.onclick=()=>show(true,1);x.onclick=()=>show(false,1);
