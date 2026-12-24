@@ -1,6 +1,6 @@
 {
   "_about": "Read live by pricing.pxrouter.com. Per path: title, description, heading, faq[{q,a,must?}]. Plain text only. An FAQ item is hidden when any string in 'must' is no longer on the page, so old prices never show.",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "pages": {
     "/models/seedance-2-6/": {
       "heading": "Seedance 2.6 cost per video, per minute and API key",
@@ -60,6 +60,20 @@
         {"q": "Seedance 2.5 生成一条视频多少钱？", "a": "5 秒视频：480p 约 $0.161，720p 约 $0.217，1080p 约 $0.554。10 秒约为两倍。", "must": ["$0.161", "$0.217", "$0.554"]},
         {"q": "Seedance 2.5 生成一分钟视频多少钱？", "a": "60 秒：480p 约 $1.93，720p 约 $2.61，1080p 约 $6.65，不含重拍。单次最长 30 秒。", "must": ["$0.0322", "$0.0435", "$0.111"]},
         {"q": "Seedance 2.5 API 怎么接入？", "a": "注册 PxRouter，最低充值 $3，创建 Key，再按接入文档调用。没有免费 Key，充值的 $3 就是你自己测试用的余额。", "must": ["$3"]}
+      ]
+    },
+    "/models/nano-banana-pro/": {
+      "heading": "Nano Banana Pro cost per image and API key",
+      "faq": [
+        {"q": "What does Nano Banana Pro cost per image at 1K, 2K and 4K?", "a": "1K and 2K images cost $0.0385 each and 4K images cost $0.0447 each. For 1,000 images that is about $38.50 at 1K or 2K, or $44.70 at 4K, before retakes.", "must": ["$0.0385", "$0.0447"]},
+        {"q": "How do I get a Nano Banana Pro API key, and is it free?", "a": "There is no free key. Create a PxRouter account, top up from $3, create a key in the console and use the model ID shown under Specs. At $0.0385 per image, $3 covers about 77 images at 1K or 2K.", "must": ["$3", "$0.0385"]}
+      ]
+    },
+    "/models/seedream-5-5/": {
+      "heading": "Seedream 5.5 cost for larger batches",
+      "faq": [
+        {"q": "How much do 100 or 1,000 Seedream 5.5 images cost?", "a": "Up to 1.5K, 100 images cost $1.56 and 1,000 cost $15.60. Above 1.5K, 100 images cost $2.76 and 1,000 cost $27.60. Choosing the smaller size for drafts keeps the total down.", "must": ["$0.0156", "$0.0276"]},
+        {"q": "Is the Seedream 5.5 API free?", "a": "No. It is billed per image, from $0.0156, and the minimum top-up is $3. That balance covers about 192 images up to 1.5K, or about 108 images above 1.5K.", "must": ["$0.0156", "$0.0276", "$3"]}
       ]
     }
   }
