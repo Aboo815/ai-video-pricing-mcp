@@ -1,6 +1,6 @@
 {
   "_about": "Read live by pricing.pxrouter.com. Per path: title, description, heading, faq[{q,a,must?}]. Plain text only. An FAQ item is hidden when any string in 'must' is no longer on the page, so old prices never show.",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "pages": {
     "/models/seedance-2-6/": {
       "heading": "Seedance 2.6 cost per video, per minute and API key",
@@ -74,6 +74,22 @@
       "faq": [
         {"q": "How much do 100 or 1,000 Seedream 5.5 images cost?", "a": "Up to 1.5K, 100 images cost $1.56 and 1,000 cost $15.60. Above 1.5K, 100 images cost $2.76 and 1,000 cost $27.60. Choosing the smaller size for drafts keeps the total down.", "must": ["$0.0156", "$0.0276"]},
         {"q": "Is the Seedream 5.5 API free?", "a": "No. It is billed per image, from $0.0156, and the minimum top-up is $3. That balance covers about 192 images up to 1.5K, or about 108 images above 1.5K.", "must": ["$0.0156", "$0.0276", "$3"]}
+      ]
+    },
+    "/zh/models/kling-4/": {
+      "title": "可灵 Kling 4.0 / 4.5 API 价格：720p 每秒 $0.123，5 秒约 $0.62",
+      "description": "可灵 4.0：720p 每秒 $0.123，1080p 约 $0.185。可灵 4.5 Preview：480p 样片约 $0.0492，1080p 约 $0.185。附 5 秒、10 秒视频成本和 unit 换算，失败任务全额退款。",
+      "heading": "可灵 API 每秒多少钱，unit 怎么换算",
+      "faq": [
+        {"q": "可灵 API 的 1 个 unit 等于多少秒？", "a": "看模型和分辨率。可灵 4.0 在 720p 下每秒用 1 个 unit，也就是每秒 $0.123，5 秒约 $0.62，10 秒约 $1.23。1080p 每秒用 1.5 个 unit，约 $0.185，10 秒约 $1.85。", "must": ["$0.123"]},
+        {"q": "可灵 4.5 Preview 生成一条 10 秒视频多少钱？", "a": "480p 样片每秒约 $0.0492，10 秒约 $0.49；1080p 每秒约 $0.185，10 秒约 $1.85。样片和升级成 1080p 是两笔费用，先出样片再升级，10 秒合计约 $2.34。", "must": ["$0.123"]}
+      ]
+    },
+    "/models/kling-4/": {
+      "heading": "Kling API cost per second and per video",
+      "faq": [
+        {"q": "How do Kling API units convert to a price per second?", "a": "It depends on the model and resolution. Kling 4.0 uses 1 unit per second at 720p, so a second costs $0.123, a 5-second clip about $0.62 and a 10-second clip about $1.23. At 1080p it uses 1.5 units, or about $0.185 per second.", "must": ["$0.123"]},
+        {"q": "How much does a 10-second Kling 4.5 Preview video cost?", "a": "A 480p draft costs about $0.0492 per second, or $0.49 for 10 seconds. At 1080p it is about $0.185 per second, or $1.85. Drafts and 1080p upgrades are billed separately, so a draft plus its upgrade comes to about $2.34.", "must": ["$0.123"]}
       ]
     }
   }
