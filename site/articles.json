@@ -1,0 +1,105 @@
+{
+ "articles": [
+  {
+   "path": "/zh/guides/seedance-2-5-price-difference/",
+   "file": "article-seedance-2-5-price-difference.zh.html",
+   "title": "同一个 Seedance 2.5，为什么 720p 一秒能差 5 倍？2026 最新价格与计费拆解 | PxRouter",
+   "h1": "同一个 Seedance 2.5，为什么 720p 一秒能差 5 倍？",
+   "desc": "对比官方原价 $0.231/秒与特惠线 $0.0435/秒，拆解 Seedance 2.5 的 Token 计费公式、参考视频计费规则、特惠线的限制，以及计入可用比例后的真实成本算法。",
+   "date": "2026-12-25",
+   "ld": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Article",
+      "headline": "同一个 Seedance 2.5，为什么 720p 一秒能差 5 倍？",
+      "description": "对比官方原价 $0.231/秒与特惠线 $0.0435/秒，拆解 Seedance 2.5 的 Token 计费公式、参考视频计费规则、特惠线的限制，以及计入可用比例后的真实成本算法。",
+      "inLanguage": "zh-CN",
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "mainEntityOfPage": "https://pricing.pxrouter.com/zh/guides/seedance-2-5-price-difference/",
+      "author": {
+       "@type": "Organization",
+       "name": "PxRouter",
+       "url": "https://pxrouter.com/"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "PxRouter",
+       "url": "https://pxrouter.com/"
+      },
+      "about": [
+       "Seedance 2.5",
+       "AI 视频生成 API 价格"
+      ],
+      "citation": [
+       "https://argolink.io/en/blog/seedance-2-5-api-pricing",
+       "https://www.ai-indeed.com/encyclopedia/29280.html",
+       "https://dev.to/sunsiyuan/seedance-25-api-cost-per-second-on-seven-platforms-december-2026-a02"
+      ]
+     },
+     {
+      "@type": "FAQPage",
+      "mainEntity": [
+       {
+        "@type": "Question",
+        "name": "便宜的是同一个 Seedance 2.5 模型吗？",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "线路标注为 Seedance 2.5。为了避免口说无凭，建议按上面第八节的方法拿真实提示词做一次 A/B 对比，心里踏实了再放量。"
+        }
+       },
+       {
+        "@type": "Question",
+        "name": "生成失败会扣费吗？",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "不会，失败自动不扣费。"
+        }
+       },
+       {
+        "@type": "Question",
+        "name": "怎么付款？",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "目前支持 USDT（TRC20），也可以通过支付宝、微信购买兑换码充值。暂时还不支持直接刷信用卡。"
+        }
+       },
+       {
+        "@type": "Question",
+        "name": "这个价格会一直不变吗？",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "上游渠道和算力政策随时在变，价格会有浮动。一切以 PxRouter 价格页 当天显示的数字为准。"
+        }
+       }
+      ]
+     },
+     {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "价格",
+        "item": "https://pricing.pxrouter.com/zh/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "指南",
+        "item": "https://pricing.pxrouter.com/zh/guides/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "同一个 Seedance 2.5，为什么 720p 一秒能差 5 倍？",
+        "item": "https://pricing.pxrouter.com/zh/guides/seedance-2-5-price-difference/"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

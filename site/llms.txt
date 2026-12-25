@@ -160,6 +160,7 @@ No. Failed tasks are fully refunded. Completed video tasks are billed at the lis
 
 - [Seedance 2.5 API cost per second](https://pricing.pxrouter.com/guides/seedance-2-5-cost-per-second/): what $3 actually buys
 - [Credits or per-second?](https://pricing.pxrouter.com/guides/credits-vs-per-second/): how to compare Seedance 2.5 prices
+- [Seedance 2.5 为什么 720p 一秒能差 5 倍（中文）](https://pricing.pxrouter.com/zh/guides/seedance-2-5-price-difference/): official vs volume-deal price, token formula, reference-video billing, limits of the cheaper line, cost per usable clip
 - [Free cost tools](https://pricing.pxrouter.com/tools/): AI video cost calculator
 - [Video price table (JSON)](https://pricing.pxrouter.com/pricing.json): machine-readable per-second prices
 - [n8n workflow template](https://github.com/Aboo815/n8n-seedance-bulk-product-videos): bulk e-commerce product videos from Google Sheets to Seedance 2.5 to Google Drive
