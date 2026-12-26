@@ -1,13 +1,14 @@
 {
   "_about": "Read live by pricing.pxrouter.com. Per path: title, description, heading, faq[{q,a,must?}]. Plain text only. An FAQ item is hidden when any string in 'must' is no longer on the page, so old prices never show.",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "pages": {
     "/models/seedance-2-6/": {
       "heading": "Seedance 2.6 cost per video, per minute and API key",
       "faq": [
         {"q": "How much does Seedance 2.6 cost per video?", "a": "At 720p, a 5-second video costs about $0.294 and a 10-second video about $0.589. At 1080p the same clips cost about $0.757 and $1.51. You pay for the seconds you generate, and failed tasks are refunded.", "must": ["$0.294", "$0.589", "$0.757", "$1.51"]},
         {"q": "How much does Seedance 2.6 cost per minute?", "a": "60 seconds of 720p footage costs about $3.53 at $0.0589 per second. One request can be up to 30 seconds, so a one-minute video needs at least two requests. Allow extra for retakes.", "must": ["$0.0589"]},
-        {"q": "How do I get a Seedance 2.6 API key?", "a": "Create a PxRouter account, top up from $3, then create a key in the console and send it as a Bearer token. There is no free key; the $3 is balance you spend on your own tests.", "must": ["$3"]}
+        {"q": "How do I get a Seedance 2.6 API key?", "a": "Create a PxRouter account, top up from $3, then create a key in the console and send it as a Bearer token. There is no free key; the $3 is balance you spend on your own tests.", "must": ["$3"]},
+        {"q": "What is Seedance 2.6 pricing at 1080p and 4K?", "a": "Per second, 720p costs $0.0589, 1080p costs $0.151 and 4K costs $0.234. A 5-second clip is about $0.757 at 1080p and $1.17 at 4K, so 4K costs about four times as much as 720p. Test the prompt at 720p first, then render the version you keep in 4K.", "must": ["$0.0589", "$0.151", "$0.234", "$0.757", "$1.17"]}
       ]
     },
     "/models/seedance-2-6-flash/": {
@@ -52,6 +53,19 @@
         {"q": "Seedance 2.6 生成一条视频多少钱？", "a": "720p 下，5 秒约 $0.294，10 秒约 $0.589；1080p 下，5 秒约 $0.757，10 秒约 $1.51。按生成的秒数计费，失败退款。", "must": ["$0.294", "$0.589", "$0.757", "$1.51"]},
         {"q": "Seedance 2.6 生成一分钟视频多少钱？", "a": "720p 每秒 $0.0589，60 秒约 $3.53，不含重拍。单次最长 30 秒，一分钟至少要分两次生成。", "must": ["$0.0589"]},
         {"q": "Seedance 2.6 API Key 怎么获取？", "a": "注册 PxRouter，最低充值 $3，在控制台创建 Key 即可调用。没有免费 Key，充值的 $3 就是你自己测试用的余额。", "must": ["$3"]}
+      ]
+    },
+    "/zh/models/seedance-2-6-flash/": {
+      "heading": "Seedance 2.6 Flash 一条视频、一分钟多少钱",
+      "faq": [
+        {"q": "Seedance 2.6 Flash 生成一条视频、一分钟视频多少钱？", "a": "720p 下，5 秒约 $0.0561，10 秒约 $0.112，60 秒约 $0.67；1080p 下，5 秒约 $0.217，10 秒约 $0.435，60 秒约 $2.61。以上不含重拍，单次最长 30 秒，一分钟至少要分两次生成。", "must": ["$0.0561", "$0.112", "$0.217", "$0.435", "$0.0112", "$0.0435"]},
+        {"q": "Seedance 2.6 Flash 和 Seedance 2.6 怎么选？", "a": "要批量出片、试分镜，先用 Flash，720p 每秒 $0.0112，最高到 1080p。要 4K 成片或更高画质，用 Seedance 2.6。常见做法是先用 Flash 定下提示词和镜头，再用 Seedance 2.6 出最终版。", "must": ["$0.0112"]}
+      ]
+    },
+    "/zh/models/seedance-2-5-flash/": {
+      "heading": "Seedance 2.5 Flash 一条视频、一分钟多少钱",
+      "faq": [
+        {"q": "Seedance 2.5 Flash 生成一条视频、一分钟视频多少钱？", "a": "480p 每秒 $0.0210，5 秒约 $0.105，60 秒约 $1.26；720p 每秒 $0.0294，5 秒约 $0.147，60 秒约 $1.76。以上不含重拍。这个型号最高 720p，需要 1080p 要换其他型号。", "must": ["$0.0210", "$0.105", "$0.0294", "$0.147"]}
       ]
     },
     "/zh/models/seedance-2-5/": {
