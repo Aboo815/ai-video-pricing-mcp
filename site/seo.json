@@ -1,6 +1,6 @@
 {
   "_about": "Read live by pricing.pxrouter.com. Per path: title, description, heading, faq[{q,a,must?}]. Plain text only. An FAQ item is hidden when any string in 'must' is no longer on the page, so old prices never show.",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "pages": {
     "/models/seedance-2-6/": {
       "heading": "Seedance 2.6 cost per video, per minute and API key",
@@ -25,7 +25,14 @@
         {"q": "How much does Seedance 2.5 cost per video?", "a": "A 5-second video costs about $0.161 at 480p, $0.217 at 720p and $0.554 at 1080p. A 10-second video costs about twice as much.", "must": ["$0.161", "$0.217", "$0.554"]},
         {"q": "How much does Seedance 2.5 cost per minute?", "a": "60 seconds costs about $1.93 at 480p, $2.61 at 720p and $6.65 at 1080p, before retakes. One request can be up to 30 seconds.", "must": ["$0.0322", "$0.0435", "$0.111"]},
         {"q": "What is the cheapest way to use the Seedance 2.5 API?", "a": "It depends on clip length. For short clips, pay per second. For a full 30-second clip, compare the 30-second flat rate, which is priced per video and listed on its own page under Other models.", "must": ["30 s flat rate"]},
-        {"q": "How do I get a Seedance 2.5 API key?", "a": "Create a PxRouter account, top up from $3, then create a key in the console and send it as a Bearer token. There is no free key; the $3 is balance you spend on your own tests.", "must": ["$3"]}
+        {"q": "How do I get a Seedance 2.5 API key?", "a": "Create a PxRouter account, top up from $3, then create a key in the console and send it as a Bearer token. There is no free key; the $3 is balance you spend on your own tests.", "must": ["$3"]},
+        {"q": "What is Seedance 2.5 API pricing at 4K?", "a": "4K costs $0.196 per second, so a 5-second clip is about $0.981, a 10-second clip about $1.96 and 60 seconds about $11.76, before retakes. That is about 4.5 times the 720p price of $0.0435 per second, so settle the prompt at 720p and render only the final version in 4K.", "must": ["$0.196", "$0.981", "$1.96", "$0.0435"]}
+      ]
+    },
+    "/models/seedance-2-5-flash/": {
+      "heading": "Seedance 2.5 Flash cost per video and per minute",
+      "faq": [
+        {"q": "How much does Seedance 2.5 Flash cost per video and per minute?", "a": "At 480p ($0.0210 per second), 5 seconds costs about $0.105, 10 seconds about $0.210 and 60 seconds about $1.26. At 720p ($0.0294 per second), the same lengths cost about $0.147, $0.294 and $1.76. These figures exclude retakes. One request can be up to 30 seconds, and 720p is the highest resolution for this model.", "must": ["$0.0210", "$0.105", "$0.210", "$0.0294", "$0.147", "$0.294"]}
       ]
     },
     "/models/seedance-2-5-deal/": {
@@ -73,7 +80,8 @@
       "faq": [
         {"q": "Seedance 2.5 生成一条视频多少钱？", "a": "5 秒视频：480p 约 $0.161，720p 约 $0.217，1080p 约 $0.554。10 秒约为两倍。", "must": ["$0.161", "$0.217", "$0.554"]},
         {"q": "Seedance 2.5 生成一分钟视频多少钱？", "a": "60 秒：480p 约 $1.93，720p 约 $2.61，1080p 约 $6.65，不含重拍。单次最长 30 秒。", "must": ["$0.0322", "$0.0435", "$0.111"]},
-        {"q": "Seedance 2.5 API 怎么接入？", "a": "注册 PxRouter，最低充值 $3，创建 Key，再按接入文档调用。没有免费 Key，充值的 $3 就是你自己测试用的余额。", "must": ["$3"]}
+        {"q": "Seedance 2.5 API 怎么接入？", "a": "注册 PxRouter，最低充值 $3，创建 Key，再按接入文档调用。没有免费 Key，充值的 $3 就是你自己测试用的余额。", "must": ["$3"]},
+        {"q": "Seedance 2.5 API 价格表：各分辨率每秒多少钱？", "a": "480p 每秒 $0.0322，720p 每秒 $0.0435，1080p 每秒 $0.111，4K 每秒 $0.196。4K 视频 5 秒约 $0.981，10 秒约 $1.96，单价约为 720p 的 4.5 倍。建议先用 720p 定稿，最终版再出 4K。", "must": ["$0.0322", "$0.0435", "$0.111", "$0.196", "$0.981", "$1.96"]}
       ]
     },
     "/models/nano-banana-pro/": {
