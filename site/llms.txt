@@ -24,10 +24,10 @@ PxRouter publishes two lines. **Enterprise Direct** is the direct official chann
 | Seedance 2.6 | 4K | $1.0100 | - | - | $0.2341 |
 | Seedance 2.6 Flash | 720p | $0.1020 | - | - | $0.0112 |
 | Seedance 2.6 Flash | 1080p | $0.2040 | - | - | $0.0435 |
-| Seedance 2.5 | 480p | $0.1040 | $0.0714 | 31% | $0.0322 |
-| Seedance 2.5 | 720p | $0.2310 | $0.1587 | 31% | $0.0435 |
-| Seedance 2.5 | 1080p | $0.5690 | $0.3927 | 31% | $0.1107 |
-| Seedance 2.5 | 4K | $0.9140 | - | - | $0.1963 |
+| Seedance 2.5 | 480p | $0.1040 | $0.0714 | 31% | $0.0345 |
+| Seedance 2.5 | 720p | $0.2310 | $0.1587 | 31% | $0.0465 |
+| Seedance 2.5 | 1080p | $0.5690 | $0.3927 | 31% | $0.1184 |
+| Seedance 2.5 | 4K | $0.9140 | - | - | $0.2099 |
 | Seedance 2.5 Flash | 480p | $0.0680 | $0.0510 | 25% | $0.0210 |
 | Seedance 2.5 Flash | 720p | $0.1510 | - | - | $0.0294 |
 | Seedance 2.0 | 480p | $0.0680 | $0.0469 | 31% | $0.0196 |
@@ -158,7 +158,7 @@ No. Failed tasks are fully refunded. Completed video tasks are billed at the lis
 
 ## Guides and tools
 
-- [Seedance 2.5 API cost per second](https://pricing.pxrouter.com/guides/seedance-2-5-cost-per-second/): what $3 actually buys
+- [Seedance 2.5 API cost per second](https://pricing.pxrouter.com/guides/seedance-2-5-cost-per-second/): 6 providers compared, checked 2026-12-27. At 720p: PxRouter direct line (global route) $0.1849, BytePlus official list $0.2311, Runway API $0.30, WaveSpeedAI $0.324, PiAPI $0.35, fal.ai $0.473
 - [Credits or per-second?](https://pricing.pxrouter.com/guides/credits-vs-per-second/): how to compare Seedance 2.5 prices
 - [Seedance 2.5 为什么 720p 一秒能差 5 倍（中文）](https://pricing.pxrouter.com/zh/guides/seedance-2-5-price-difference/): official vs volume-deal price, token formula, reference-video billing, limits of the cheaper line, cost per usable clip
 - [Free cost tools](https://pricing.pxrouter.com/tools/): AI video cost calculator
