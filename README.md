@@ -10,6 +10,8 @@ An open-source [Model Context Protocol](https://modelcontextprotocol.io) server 
 
 **Current prices:** https://pricing.pxrouter.com/?utm_source=mcp&utm_medium=tool&utm_campaign=pricing
 
+**Price record (December 2026):** [Seedance API per-second prices on December 30, 2026](https://pricing.pxrouter.com/guides/seedance-api-price-2026-12/), with [CSV data](site/seedance-api-price-2026-12.csv).
+
 ## Install
 
 Requires [Node.js](https://nodejs.org) 18 or later.
