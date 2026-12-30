@@ -1,0 +1,17 @@
+date,model,model_id,line,official_usd,pxrouter_usd,unit,basis,note,source
+2026-12-30,Seedance 2.6,seedance-2.6-yh,value,0.2267,0.0630,per second,720p 16:9 no reference video,,https://pxrouter.com/pricing/seedance
+2026-12-30,Seedance 2.6,doubao-seedance-2-6-261111,official-direct,0.2267,0.1677,per second,720p 16:9 no reference video,,https://pxrouter.com/pricing/seedance
+2026-12-30,Seedance 2.6 Flash,seedance-2.6-flash-yh,value,0.1015,0.0240,per second,720p 16:9 no reference video,,https://pxrouter.com/pricing/seedance
+2026-12-30,Seedance 2.5,seedance-2.5-yh,value,0.2267,0.0525,per second,720p 16:9 no reference video,,https://pxrouter.com/pricing/seedance
+2026-12-30,Seedance 2.5,seedance-2.5-stable-yh,value,0.2267,0.0690,per second,720p 16:9 no reference video,,https://pxrouter.com/pricing/seedance
+2026-12-30,Seedance 2.5,doubao-seedance-2-5-261111,official-direct,0.2267,0.1541,per second,720p 16:9 no reference video,year-end,https://pxrouter.com/pricing/seedance
+2026-12-30,Seedance 2.5 Flash,seedance-2.5-flash-yh,value,0.1490,0.0360,per second,720p 16:9 no reference video,,https://pxrouter.com/pricing/seedance
+2026-12-30,Seedance 2.5 Flash,doubao-seedance-2-5-flash-261111,official-direct,0.1490,0.1013,per second,720p 16:9 no reference video,year-end,https://pxrouter.com/pricing/seedance
+2026-12-30,Seedance 2.0,seedance-2.0-yh,value,0.1490,0.0390,per second,720p 16:9 no reference video,,https://pxrouter.com/pricing/seedance
+2026-12-30,Seedance 2.0,doubao-seedance-2-0-261111,official-direct,0.1490,0.1013,per second,720p 16:9 no reference video,year-end,https://pxrouter.com/pricing/seedance
+2026-12-30,Seedance 2.0 Fast,seedance-2.0-fast-yh,value,0.1198,0.0225,per second,720p 16:9 no reference video,,https://pxrouter.com/pricing/seedance
+2026-12-30,Seedance 2.0 Fast,doubao-seedance-2-0-fast-261111,official-direct,0.1198,0.0647,per second,720p 16:9 no reference video,,https://pxrouter.com/pricing/seedance
+2026-12-30,Seedance 2.0 Mini,seedance-2.0-mini-yh,value,0.0745,0.0240,per second,720p 16:9 no reference video,,https://pxrouter.com/pricing/seedance
+2026-12-30,Seedance 2.0 Mini,doubao-seedance-2-0-mini-261111,official-direct,0.0745,0.0298,per second,720p 16:9 no reference video,,https://pxrouter.com/pricing/seedance
+2026-12-30,Seedance 2.5,seedance-2.5-deal2-yh,value,,0.8995,per clip up to 30s,720p 16:9 no reference video,,https://pxrouter.com/pricing/seedance
+2026-12-30,Seedance 2.0 Fast,seedance-2.0-fast-deal-yh,value,,0.1994,per clip up to 15s,720p 16:9 no reference video,,https://pxrouter.com/pricing/seedance

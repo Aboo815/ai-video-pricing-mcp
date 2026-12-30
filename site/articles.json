@@ -1,6 +1,117 @@
 {
  "articles": [
   {
+   "path": "/zh/guides/seedance-api-price-2026-12/",
+   "file": "article-seedance-api-price-2026-12.zh.html",
+   "title": "Seedance API 价格记录 2026 年 12 月：按秒计费 $0.0225 起 | PxRouter",
+   "h1": "Seedance API 价格记录（2026 年 12 月）：720p 按秒计费最低 $0.0225",
+   "desc": "Seedance 2.6、2.5、2.0 在 2026-12-30 的每秒价格，特价与官方直连对照官方价。",
+   "date": "2026-12-30",
+   "stat": "$0.0225",
+   "statLabel": "每秒起，720p，特价线",
+   "ld": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Article",
+      "headline": "Seedance API 价格记录（2026 年 12 月）：720p 按秒计费最低 $0.0225",
+      "description": "Seedance 2.6、2.5、2.0 在 2026-12-30 的每秒价格，特价与官方直连对照官方价。",
+      "inLanguage": "zh-CN",
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "mainEntityOfPage": "https://pricing.pxrouter.com/zh/guides/seedance-api-price-2026-12/",
+      "author": {
+       "@type": "Organization",
+       "name": "PxRouter",
+       "url": "https://pxrouter.com/"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "PxRouter",
+       "url": "https://pxrouter.com/"
+      }
+     },
+     {
+      "@type": "Dataset",
+      "name": "Seedance API 价格记录 2026-12-30",
+      "description": "Seedance 2.6、2.5、2.0 在 2026-12-30 的每秒价格，特价与官方直连对照官方价。",
+      "url": "https://pricing.pxrouter.com/zh/guides/seedance-api-price-2026-12/",
+      "temporalCoverage": "2026-12-30",
+      "creator": {
+       "@type": "Organization",
+       "name": "PxRouter",
+       "url": "https://pxrouter.com/"
+      },
+      "distribution": {
+       "@type": "DataDownload",
+       "encodingFormat": "text/csv",
+       "contentUrl": "https://pricing.pxrouter.com/guides/seedance-api-price-2026-12.csv"
+      }
+     },
+     {
+      "@type": "FAQPage",
+      "mainEntity": [
+       {
+        "@type": "Question",
+        "name": "特价线和官方直连有什么区别？",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "两者是不同渠道，型号 ID 和使用限制不同。下单前请看价格页上每个型号的“使用限制”。"
+        }
+       },
+       {
+        "@type": "Question",
+        "name": "这些价格一直有效吗？",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "不保证。本页是 2026 年 12 月 30 日的记录，现价以价格页为准。"
+        }
+       },
+       {
+        "@type": "Question",
+        "name": "官方价按什么算？",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "Seedance 2.6 对照海外官方价，其余常规版对照国内官方价。"
+        }
+       },
+       {
+        "@type": "Question",
+        "name": "生成失败扣费吗？",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "失败任务全额退款。"
+        }
+       }
+      ]
+     },
+     {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "价格",
+        "item": "https://pricing.pxrouter.com/zh/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "指南",
+        "item": "https://pricing.pxrouter.com/zh/guides/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Seedance API 价格记录（2026 年 12 月）：720p 按秒计费最低 $0.0225",
+        "item": "https://pricing.pxrouter.com/zh/guides/seedance-api-price-2026-12/"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
    "path": "/zh/guides/seedance-2-5-price-difference/",
    "file": "article-seedance-2-5-price-difference.zh.html",
    "title": "同一个 Seedance 2.5，为什么 720p 一秒能差 5 倍？2026 最新价格与计费拆解 | PxRouter",

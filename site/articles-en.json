@@ -1,0 +1,115 @@
+{
+ "articles": [
+  {
+   "path": "/guides/seedance-api-price-2026-12/",
+   "file": "article-seedance-api-price-2026-12.en.html",
+   "title": "Seedance API Price Record (Dec 2026): per-second from $0.0225 | PxRouter",
+   "h1": "Seedance API Price Record, December 2026: Per-Second Pricing from $0.0225 at 720p",
+   "desc": "Seedance 2.6, 2.5 and 2.0 per-second prices on Dec 30, 2026, compared with official prices.",
+   "date": "2026-12-30",
+   "stat": "$0.0225",
+   "statLabel": "per second from, 720p, value line",
+   "ld": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Article",
+      "headline": "Seedance API Price Record, December 2026: Per-Second Pricing from $0.0225 at 720p",
+      "description": "Seedance 2.6, 2.5 and 2.0 per-second prices on Dec 30, 2026, compared with official prices.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "mainEntityOfPage": "https://pricing.pxrouter.com/guides/seedance-api-price-2026-12/",
+      "author": {
+       "@type": "Organization",
+       "name": "PxRouter",
+       "url": "https://pxrouter.com/"
+      },
+      "publisher": {
+       "@type": "Organization",
+       "name": "PxRouter",
+       "url": "https://pxrouter.com/"
+      }
+     },
+     {
+      "@type": "Dataset",
+      "name": "Seedance API price record 2026-12-30",
+      "description": "Seedance 2.6, 2.5 and 2.0 per-second prices on Dec 30, 2026, compared with official prices.",
+      "url": "https://pricing.pxrouter.com/guides/seedance-api-price-2026-12/",
+      "temporalCoverage": "2026-12-30",
+      "creator": {
+       "@type": "Organization",
+       "name": "PxRouter",
+       "url": "https://pxrouter.com/"
+      },
+      "distribution": {
+       "@type": "DataDownload",
+       "encodingFormat": "text/csv",
+       "contentUrl": "https://pricing.pxrouter.com/guides/seedance-api-price-2026-12.csv"
+      }
+     },
+     {
+      "@type": "FAQPage",
+      "mainEntity": [
+       {
+        "@type": "Question",
+        "name": "What is the difference between the value line and official direct?",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "They are separate channels with their own model IDs and usage limits. Check the limits on the pricing page before ordering."
+        }
+       },
+       {
+        "@type": "Question",
+        "name": "Are these prices permanent?",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "No guarantee. This is a record of December 30, 2026. See the live pricing page for current prices."
+        }
+       },
+       {
+        "@type": "Question",
+        "name": "Which official price is used?",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "The overseas official price for Seedance 2.6, and the China official price for the other standard models."
+        }
+       },
+       {
+        "@type": "Question",
+        "name": "Are failed generations charged?",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "Failed jobs are refunded in full."
+        }
+       }
+      ]
+     },
+     {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Prices",
+        "item": "https://pricing.pxrouter.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Guides",
+        "item": "https://pricing.pxrouter.com/guides/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Seedance API Price Record, December 2026: Per-Second Pricing from $0.0225 at 720p",
+        "item": "https://pricing.pxrouter.com/guides/seedance-api-price-2026-12/"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
