@@ -12,6 +12,12 @@ An open-source [Model Context Protocol](https://modelcontextprotocol.io) server 
 
 **Price record (December 2026):** [Seedance API per-second prices on December 30, 2026](https://pricing.pxrouter.com/guides/seedance-api-price-2026-12/), with [CSV data](site/seedance-api-price-2026-12.csv).
 
+## Glama listing
+
+[![ai-video-pricing-mcp on Glama](https://glama.ai/mcp/servers/Aboo815/ai-video-pricing-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Aboo815/ai-video-pricing-mcp)
+
+Browse the tools and check the quality score on [Glama](https://glama.ai/mcp/servers/Aboo815/ai-video-pricing-mcp).
+
 ## Install
 
 Requires [Node.js](https://nodejs.org) 18 or later.
