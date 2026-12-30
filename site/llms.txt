@@ -118,6 +118,9 @@ No. Failed tasks are fully refunded. Completed video tasks are billed at the lis
 3. Create an API key in the group for the line you want.
 4. Send `POST https://pxrouter.com/v1/videos`, then poll `GET https://pxrouter.com/v1/videos/{id}` and download from `GET https://pxrouter.com/v1/videos/{id}/content`.
 
+## Dated price records
+- [Seedance API price record, December 30, 2026](https://pricing.pxrouter.com/guides/seedance-api-price-2026-12/): per-second prices from $0.0225 at 720p that day; a frozen snapshot, not live prices. Chinese: https://pricing.pxrouter.com/zh/guides/seedance-api-price-2026-12/ CSV: https://pricing.pxrouter.com/guides/seedance-api-price-2026-12.csv
+
 ## Main pages
 
 - [API pricing home](https://pricing.pxrouter.com/): current prices for every model, compared with official list prices
