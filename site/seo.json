@@ -1,6 +1,6 @@
 {
   "_about": "Read live by pricing.pxrouter.com. Per path: title, description, heading, faq[{q,a,must?}]. Plain text only. An FAQ item is hidden when any string in 'must' is no longer on the page, so old prices never show.",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "pages": {
     "/models/seedance-2-6/": {
       "heading": "Seedance 2.6 cost per video, per minute and API key",
@@ -119,33 +119,18 @@
       "heading": "Seedance 2.0 cost per video and per minute",
       "faq": [
         {
-          "q": "How much does Seedance 2.0 cost per video?",
-          "a": "A 5-second video costs about $0.0981 at 480p, $0.161 at 720p and $0.336 at 1080p.",
+          "q": "How much does a Seedance 2.0 video cost at 480p and 4K?",
+          "a": "On the value line, 480p costs $0.0240 per second: about $0.12 for 5 seconds, $0.24 for 10 seconds and $1.44 for 60 seconds. 4K costs $0.2204 per second: about $1.10, $2.20 and $13.22 for the same lengths. 4K costs roughly nine times as much as 480p, so approve the shot at 480p before rendering in 4K. Retakes are extra.",
           "must": [
-            "$0.0981",
-            "$0.161",
-            "$0.336"
+            "$0.0240",
+            "$0.2204"
           ]
         },
         {
-          "q": "How much does Seedance 2.0 cost per minute?",
-          "a": "60 seconds costs about $1.18 at 480p, $1.93 at 720p and $4.04 at 1080p, before retakes.",
+          "q": "Seedance 2.0 vs 2.6: what is the difference in price and limits?",
+          "a": "Seedance 2.0 costs $0.0390 per second at 720p on the value line, and it offers a cheaper 480p tier that Seedance 2.6 does not have. Seedance 2.0 generates 4 to 15 seconds per request with up to 9 images, 3 videos and 3 audio files. Seedance 2.6 generates 4 to 30 seconds with up to 30 images, 10 videos and 10 audio files. Choose 2.6 for longer shots or more references, and check its page for the current price.",
           "must": [
-            "$0.0196",
-            "$0.0322",
-            "$0.0673"
-          ]
-        },
-        {
-          "q": "What is Seedance 2.0 API pricing at 1080p and 4K?",
-          "a": "1080p costs $0.0673 per second and 4K costs $0.182 per second. A 5-second clip is about $0.336 at 1080p and $0.911 at 4K, and a 10-second clip about $0.673 and $1.82. 4K costs about 2.7 times as much as 1080p, so approve the shot at a lower resolution before rendering in 4K.",
-          "must": [
-            "$0.0673",
-            "$0.182",
-            "$0.336",
-            "$0.911",
-            "$0.673",
-            "$1.82"
+            "$0.0390"
           ]
         }
       ]
@@ -154,22 +139,12 @@
       "heading": "Seedance 2.0 Mini price per video and per minute",
       "faq": [
         {
-          "q": "What is the Seedance 2.0 Mini price per video and per minute?",
-          "a": "At 480p ($0.0126 per second), 5 seconds costs about $0.0631, 10 seconds about $0.126 and 60 seconds about $0.76. At 720p ($0.0196 per second), the same lengths cost about $0.0981, $0.196 and $1.18. One request can be up to 15 seconds, so a one-minute video needs at least four requests. Retakes are extra.",
+          "q": "How many Seedance 2.0 Mini videos does a $3 top-up cover?",
+          "a": "At 480p ($0.0150 per second), $3 covers 200 seconds, or 40 videos of 5 seconds. At 720p ($0.0240 per second), it covers 125 seconds, or 25 videos of 5 seconds. One minute at 480p costs about $0.90. Retakes use the same balance.",
           "must": [
-            "$0.0126",
-            "$0.0631",
-            "$0.126",
-            "$0.0196",
-            "$0.0981",
-            "$0.196"
-          ]
-        },
-        {
-          "q": "Seedance 2.0 Mini vs Seedance 2.0: what is the difference?",
-          "a": "Mini costs less per second but stops at 720p, while Seedance 2.0 also offers 1080p and 4K. Both generate 4 to 15 seconds per request and accept up to 9 images, 3 videos and 3 audio files as references. Use Mini at $0.0196 per second for 720p samples and storyboards, and Seedance 2.0 when you need a higher-resolution final.",
-          "must": [
-            "$0.0196"
+            "$3",
+            "$0.0150",
+            "$0.0240"
           ]
         }
       ]
@@ -190,20 +165,12 @@
       "heading": "Seedance 2.6 一条视频、一分钟多少钱",
       "faq": [
         {
-          "q": "Seedance 2.6 生成一条视频多少钱？",
-          "a": "720p 下，5 秒约 $0.294，10 秒约 $0.589；1080p 下，5 秒约 $0.757，10 秒约 $1.51。按生成的秒数计费，失败退款。",
+          "q": "Seedance 2.6 的 4K 视频，一条多少钱？",
+          "a": "特价线路 4K 每秒 $0.2834，5 秒约 $1.42，10 秒约 $2.83，60 秒约 $17.00；1080p 每秒 $0.1829，60 秒约 $10.97。以上不含重拍。4K 单价约为 720p 的 4.5 倍，建议先用 720p 把提示词和镜头定下来，只把最终版出成 4K。",
           "must": [
-            "$0.294",
-            "$0.589",
-            "$0.757",
-            "$1.51"
-          ]
-        },
-        {
-          "q": "Seedance 2.6 生成一分钟视频多少钱？",
-          "a": "720p 每秒 $0.0589，60 秒约 $3.53，不含重拍。单次最长 30 秒，一分钟至少要分两次生成。",
-          "must": [
-            "$0.0589"
+            "$0.2834",
+            "$0.1829",
+            "$0.0630"
           ]
         },
         {
@@ -211,17 +178,6 @@
           "a": "注册 PxRouter，最低充值 $3，在控制台创建 Key 即可调用。没有免费 Key，充值的 $3 就是你自己测试用的余额。",
           "must": [
             "$3"
-          ]
-        },
-        {
-          "q": "Seedance 2.6 价格表：1080p 和 4K 每秒多少钱？",
-          "a": "720p 每秒 $0.0589，1080p 每秒 $0.151，4K 每秒 $0.234。4K 视频 5 秒约 $1.17，10 秒约 $2.34，单价约为 720p 的 4 倍。建议先用 720p 把提示词和镜头定下来，只把最终版出成 4K。",
-          "must": [
-            "$0.0589",
-            "$0.151",
-            "$0.234",
-            "$1.17",
-            "$2.34"
           ]
         }
       ]
